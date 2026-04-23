@@ -1,0 +1,213 @@
+- generic [active] [ref=e1]:
+  - link "Skip to Main Content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - navigation [ref=e7]:
+        - generic [ref=e9]:
+          - link "Learn how Unified Access governs usage of credentials and secrets by humans and AI agents" [ref=e10] [cursor=pointer]:
+            - /url: /product/unified-access
+            - generic [ref=e11]:
+              - text: Learn how Unified Access governs usage of credentials and secrets by humans and AI
+              - generic [ref=e12]: agents
+          - button "Close" [ref=e13] [cursor=pointer]
+        - generic [ref=e17]:
+          - link "1Password Home Page" [ref=e20] [cursor=pointer]:
+            - /url: /
+            - img "1Password" [ref=e22]
+          - button "open navigation menu" [ref=e25] [cursor=pointer]
+      - main [ref=e27]:
+        - generic [ref=e31]:
+          - generic [ref=e32]:
+            - generic [ref=e33] [cursor=pointer]: Business
+            - switch "Currently showing Business. Toggle to show Personal" [ref=e37] [cursor=pointer]
+            - generic [ref=e39] [cursor=pointer]: Personal
+          - generic [ref=e42]:
+            - generic [ref=e43]:
+              - heading "Secure access for every human and AI agent" [level=1] [ref=e45]
+              - paragraph [ref=e47]: Visibility and control for humans and AI agents, built on the most trusted vault for identities, credentials, and secrets.
+            - generic [ref=e48]:
+              - link "Talk to sales" [ref=e50] [cursor=pointer]:
+                - /url: /contact-sales/xam
+                - generic [ref=e51]: Talk to sales
+              - link "View plans" [ref=e53] [cursor=pointer]:
+                - /url: /pricing/xam
+                - generic [ref=e54]: View plans
+        - generic [ref=e67]:
+          - generic [ref=e71]:
+            - generic [ref=e72]:
+              - generic [ref=e73]: Modern identity security for modern work
+              - heading "Discover, secure, audit" [level=2] [ref=e74]
+            - paragraph [ref=e76]: 1Password brings control and governance to passwords, secrets, apps, and access, so your team can work confidently without added complexity.
+          - generic [ref=e77]:
+            - link "Govern credential and secret usage by humans and agents Explore 1Password® Unified Access AI access dashboard showing employees using AI apps and unique secrets accessible by AI, with usage for Claude and ChatGPT." [ref=e78] [cursor=pointer]:
+              - generic [ref=e79]:
+                - generic [ref=e80]:
+                  - heading "Govern credential and secret usage by humans and agents" [level=3] [ref=e83]
+                  - link "Explore 1Password® Unified Access" [ref=e86]:
+                    - /url: /product/unified-access
+                - img "AI access dashboard showing employees using AI apps and unique secrets accessible by AI, with usage for Claude and ChatGPT." [ref=e87]
+            - link "Secure and control passwords, passkeys, and secrets Try Enterprise Password Manager Password risk exposure dashboard showing weak and reused credentials and items not using 2FA, with a moderate risk score." [ref=e88] [cursor=pointer]:
+              - generic [ref=e89]:
+                - generic [ref=e90]:
+                  - heading "Secure and control passwords, passkeys, and secrets" [level=3] [ref=e93]
+                  - link "Try Enterprise Password Manager" [ref=e96]:
+                    - /url: /product/enterprise-password-manager
+                - img "Password risk exposure dashboard showing weak and reused credentials and items not using 2FA, with a moderate risk score." [ref=e97]
+            - link "Discover apps, manage spend, and control SaaS access Learn about SaaS Manager SaaS management dashboard showing annual spend, newly discovered applications, and counts for people, apps managed, and app owners needed." [ref=e98] [cursor=pointer]:
+              - generic [ref=e99]:
+                - generic [ref=e100]:
+                  - heading "Discover apps, manage spend, and control SaaS access" [level=3] [ref=e103]
+                  - link "Learn about SaaS Manager" [ref=e106]:
+                    - /url: /product/saas-manager
+                - img "SaaS management dashboard showing annual spend, newly discovered applications, and counts for people, apps managed, and app owners needed." [ref=e107]
+        - generic [ref=e109]:
+          - generic [ref=e114]:
+            - generic [ref=e115]: Modern work introduces new risks
+            - heading "Security has to keep up" [level=2] [ref=e116]
+          - generic [ref=e117]:
+            - generic [ref=e120]:
+              - heading "88% AI adoption is accelerating" [level=3] [ref=e121]:
+                - generic [ref=e122]: 88%
+                - generic [ref=e123]: AI adoption is accelerating
+              - paragraph [ref=e124]: "Nearly 9 in 10 organizations are already using AI — increasing access beyond traditional controls. Source: McKinsey, The state of AI in 2025"
+            - generic [ref=e127]:
+              - heading "70% SSO isn’t enough" [level=3] [ref=e128]:
+                - generic [ref=e129]: 70%
+                - generic [ref=e130]: SSO isn’t enough
+              - paragraph [ref=e131]: "Seven in 10 security pros say SSO alone can’t fully protect employee identities. Source: 1Password, 2025 Annual Report: The Access-Trust Gap"
+            - generic [ref=e134]:
+              - heading "52% Shadow IT persists" [level=3] [ref=e135]:
+                - generic [ref=e136]: 52%
+                - generic [ref=e137]: Shadow IT persists
+              - paragraph [ref=e138]: "Over half of employees have downloaded unauthorized apps, creating blind spots and lingering access. Source: 1Password, 2025 Annual Report: The Access-Trust Gap"
+        - generic [ref=e142]:
+          - img "Reddit logo" [ref=e143]
+          - generic [ref=e144]:
+            - blockquote [ref=e145]:
+              - paragraph [ref=e146]: “The concept that a person requests access to a shared vault, it goes through our approval processes, through our IGA, and then the vault just magically appears on their computer, was huge.”
+            - paragraph [ref=e148]: Nick Fohs
+            - paragraph [ref=e150]: Corporate Technology Systems Manager at Reddit
+            - link "Read Reddit's story" [ref=e153] [cursor=pointer]:
+              - /url: /customer-stories/reddit
+              - generic [ref=e154]: Read Reddit's story
+        - generic [ref=e158]:
+          - generic [ref=e159]:
+            - heading "Bring modern access under control" [level=2] [ref=e161]
+            - paragraph [ref=e163]: Keep people and AI agents moving with clarity and speed, while control and accountability are built into every action.
+          - generic [ref=e164]:
+            - link "Talk to sales" [ref=e166] [cursor=pointer]:
+              - /url: /contact-sales/xam
+              - generic [ref=e167]: Talk to sales
+            - link "View plans" [ref=e169] [cursor=pointer]:
+              - /url: /pricing/xam
+              - generic [ref=e170]: View plans
+    - contentinfo [ref=e174]:
+      - generic [ref=e175]:
+        - generic [ref=e176]:
+          - img [ref=e177]
+          - combobox "Language Selector" [ref=e179] [cursor=pointer]:
+            - button "English toggle" [ref=e180]:
+              - paragraph [ref=e181]: English
+              - button "toggle" [ref=e182]:
+                - img [ref=e183]
+                - generic [ref=e185]: Show options
+        - generic [ref=e187]:
+          - button "Downloads" [ref=e188] [cursor=pointer]:
+            - heading "Downloads" [level=6] [ref=e189]
+          - list [ref=e190]:
+            - listitem [ref=e191]:
+              - link "macOS" [ref=e193] [cursor=pointer]:
+                - /url: /downloads/mac
+            - listitem [ref=e194]:
+              - link "Windows" [ref=e196] [cursor=pointer]:
+                - /url: /downloads/windows
+            - listitem [ref=e197]:
+              - link "iOS" [ref=e199] [cursor=pointer]:
+                - /url: /downloads/ios
+            - listitem [ref=e200]:
+              - link "Android" [ref=e202] [cursor=pointer]:
+                - /url: /downloads/android
+            - listitem [ref=e203]:
+              - link "Browser" [ref=e205] [cursor=pointer]:
+                - /url: /downloads/browser-extension
+            - listitem [ref=e206]:
+              - link "Linux" [ref=e208] [cursor=pointer]:
+                - /url: /downloads/linux
+            - listitem [ref=e209]:
+              - link "CLI" [ref=e211] [cursor=pointer]:
+                - /url: /downloads/command-line
+        - generic [ref=e213]:
+          - generic [ref=e214]:
+            - button "1Password products" [ref=e216] [cursor=pointer]:
+              - heading "1Password products" [level=6] [ref=e217]
+              - img [ref=e218]
+            - button "Features" [ref=e221] [cursor=pointer]:
+              - heading "Features" [level=6] [ref=e222]
+              - img [ref=e223]
+            - button "Solutions" [ref=e226] [cursor=pointer]:
+              - heading "Solutions" [level=6] [ref=e227]
+              - img [ref=e228]
+            - button "Resources" [ref=e231] [cursor=pointer]:
+              - heading "Resources" [level=6] [ref=e232]
+              - img [ref=e233]
+          - generic [ref=e235]:
+            - button "Developers" [ref=e237] [cursor=pointer]:
+              - heading "Developers" [level=6] [ref=e238]
+              - img [ref=e239]
+            - button "Support" [ref=e242] [cursor=pointer]:
+              - heading "Support" [level=6] [ref=e243]
+              - img [ref=e244]
+            - button "Company" [ref=e247] [cursor=pointer]:
+              - heading "Company" [level=6] [ref=e248]
+              - img [ref=e249]
+            - button "Partners" [ref=e252] [cursor=pointer]:
+              - heading "Partners" [level=6] [ref=e253]
+              - img [ref=e254]
+      - generic [ref=e256]:
+        - img [ref=e258]
+        - generic [ref=e270]:
+          - generic [ref=e271]:
+            - generic [ref=e272]:
+              - link "Terms of Service" [ref=e274] [cursor=pointer]:
+                - /url: /legal/terms-of-service
+              - link "Cookie Policy" [ref=e276] [cursor=pointer]:
+                - /url: /legal/cookie-policy
+              - button "Your Privacy Choices California Consumer Privacy Act (CCPA) Opt-Out Icon" [ref=e278] [cursor=pointer]:
+                - text: Your Privacy Choices
+                - img "California Consumer Privacy Act (CCPA) Opt-Out Icon" [ref=e279]
+              - link "Privacy Policy" [ref=e285] [cursor=pointer]:
+                - /url: /legal/privacy
+              - link "Accessibility" [ref=e287] [cursor=pointer]:
+                - /url: /legal/accessibility
+              - link "Sitemap" [ref=e289] [cursor=pointer]:
+                - /url: /sitemap
+            - generic [ref=e291]:
+              - generic [ref=e292]: © 2026 1Password. All rights reserved.
+              - generic [ref=e293]: 4711 Yonge St, 10th Floor, Toronto Ontario, M2N 6K8, Canada
+          - list [ref=e295]:
+            - listitem [ref=e296]:
+              - link "1Password on X" [ref=e297] [cursor=pointer]:
+                - /url: https://twitter.com/1Password
+            - listitem [ref=e298]:
+              - link "1Password on Mastodon" [ref=e299] [cursor=pointer]:
+                - /url: https://1password.social/@1password
+            - listitem [ref=e300]:
+              - link "1Password on Reddit" [ref=e301] [cursor=pointer]:
+                - /url: https://www.reddit.com/r/1Password
+            - listitem [ref=e302]:
+              - link "1Password on YouTube" [ref=e303] [cursor=pointer]:
+                - /url: https://www.youtube.com/1PasswordVideos
+            - listitem [ref=e304]:
+              - link "1Password on GitHub" [ref=e305] [cursor=pointer]:
+                - /url: https://github.com/1Password
+            - listitem [ref=e306]:
+              - link "1Password on LinkedIn" [ref=e307] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/1password/
+            - listitem [ref=e308]:
+              - link "1Password on Instagram" [ref=e309] [cursor=pointer]:
+                - /url: https://www.instagram.com/1password/
+            - listitem [ref=e310]:
+              - link "1Password RSS" [ref=e311] [cursor=pointer]:
+                - /url: https://blog.1password.com/index.xml
+  - alert [ref=e313]

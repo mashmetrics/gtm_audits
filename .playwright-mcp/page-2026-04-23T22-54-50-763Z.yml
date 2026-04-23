@@ -1,0 +1,723 @@
+- generic [ref=e2]:
+  - navigation [ref=e4]:
+    - link "LoopNet" [ref=e6] [cursor=pointer]:
+      - /url: https://www.loopnet.com/
+      - img "LoopNet" [ref=e7]
+    - generic [ref=e8]:
+      - button "" [ref=e11] [cursor=pointer]:
+        - generic [ref=e12]: 
+      - list [ref=e13]:
+        - listitem [ref=e14]:
+          - generic [ref=e15] [cursor=pointer]: Sign In
+        - listitem [ref=e16]:
+          - link "Advertise" [ref=e17] [cursor=pointer]:
+            - /url: https://listingmanager.costar.com/subscription/signup?culture=en-US&funnel=MKADVERTISEPL_FIRST&utm_campaign=marketingsolutions&utm_source=header&utm_medium=button&utm_content=1972211567.1764001738
+    - button "" [ref=e19] [cursor=pointer]:
+      - generic [ref=e20]: 
+  - text:   
+  - main [ref=e21]:
+    - generic [ref=e22]:
+      - generic [ref=e27]:
+        - 'heading "The World''s #1 Commercial Real Estate Marketplace" [level=1] [ref=e28]'
+        - generic [ref=e31]:
+          - list [ref=e32]:
+            - listitem [ref=e33] [cursor=pointer]: For Lease
+            - listitem [ref=e34] [cursor=pointer]: For Sale
+            - listitem [ref=e35] [cursor=pointer]: Auctions
+            - listitem [ref=e36] [cursor=pointer]: Businesses For Sale
+          - generic [ref=e37]:
+            - generic [ref=e39]:
+              - generic [ref=e40] [cursor=pointer]:
+                - generic [ref=e41]: 
+                - paragraph [ref=e42]: Office
+              - generic [ref=e43] [cursor=pointer]:
+                - generic [ref=e44]: 
+                - paragraph [ref=e45]: Retail
+              - generic [ref=e46] [cursor=pointer]:
+                - generic [ref=e47]: 
+                - paragraph [ref=e48]: Industrial
+              - generic [ref=e49] [cursor=pointer]:
+                - generic [ref=e50]: 
+                - paragraph [ref=e51]: Flex
+              - generic [ref=e52] [cursor=pointer]:
+                - generic [ref=e53]: 
+                - paragraph [ref=e54]: Coworking
+              - generic [ref=e55] [cursor=pointer]:
+                - generic [ref=e56]: 
+                - paragraph [ref=e57]: Medical
+              - generic [ref=e58] [cursor=pointer]:
+                - generic [ref=e59]: 
+                - paragraph [ref=e60]: Land
+              - generic [ref=e61] [cursor=pointer]:
+                - generic [ref=e62]: 
+                - paragraph [ref=e63]: Restaurant
+              - generic [ref=e64] [cursor=pointer]:
+                - generic [ref=e65]: 
+                - paragraph [ref=e66]: Lab
+            - generic [ref=e68] [cursor=pointer]: 
+          - generic [ref=e69]:
+            - generic [ref=e71]: 
+            - generic [ref=e73]:
+              - text: 
+              - textbox "Enter a location" [active] [ref=e74]
+            - text: 
+            - generic "Search Commercial Real Estate" [ref=e75] [cursor=pointer]:
+              - generic [ref=e76]: 
+      - generic [ref=e77]:
+        - generic [ref=e78]:
+          - generic [ref=e79]:
+            - paragraph [ref=e80]: For over 30 years, LoopNet has been the trusted brand for Commercial Real Estate
+            - generic [ref=e81]:
+              - generic [ref=e82]:
+                - paragraph [ref=e83]: 300K+
+                - paragraph [ref=e84]: Active Listings
+              - generic [ref=e86]:
+                - paragraph [ref=e87]: 13M+
+                - paragraph [ref=e88]: Monthly Visitors
+              - generic [ref=e90]:
+                - paragraph [ref=e91]: $380B+
+                - paragraph [ref=e92]: In Transaction Value
+          - generic [ref=e93]:
+            - generic [ref=e94]: Companies actively searching on LoopNet
+            - generic [ref=e96]:
+              - img "Logo" [ref=e98]
+              - img "Logo" [ref=e100]
+              - img "Logo" [ref=e102]
+              - img "Logo" [ref=e104]
+              - img "Logo" [ref=e106]
+              - img "Logo" [ref=e108]
+              - img "Logo" [ref=e110]
+              - img "Logo" [ref=e112]
+              - img "Logo" [ref=e114]
+              - img "Logo" [ref=e116]
+              - img "Logo" [ref=e118]
+              - img "Logo" [ref=e120]
+              - img "Logo" [ref=e122]
+              - img "Logo" [ref=e124]
+              - img "Logo" [ref=e126]
+              - img "Logo" [ref=e128]
+              - img "Logo" [ref=e130]
+              - img "Logo" [ref=e132]
+              - img "Logo" [ref=e134]
+              - img "Logo" [ref=e136]
+              - img "Logo" [ref=e138]
+              - img "Logo" [ref=e140]
+              - img "Logo" [ref=e142]
+              - img "Logo" [ref=e144]
+              - img "Logo" [ref=e146]
+              - img "Logo" [ref=e148]
+              - img "Logo" [ref=e150]
+              - img "Logo" [ref=e152]
+              - img "Logo" [ref=e154]
+              - img "Logo" [ref=e156]
+              - img "Logo" [ref=e158]
+              - img "Logo" [ref=e160]
+              - img "Logo" [ref=e162]
+              - img "Logo" [ref=e164]
+              - img "Logo" [ref=e166]
+              - img "Logo" [ref=e168]
+              - img "Logo" [ref=e170]
+              - img "Logo" [ref=e172]
+              - img "Logo" [ref=e174]
+              - img "Logo" [ref=e176]
+              - img "Logo" [ref=e178]
+              - img "Logo" [ref=e180]
+              - img "Logo" [ref=e182]
+              - img "Logo" [ref=e184]
+              - img "Logo" [ref=e186]
+              - img "Logo" [ref=e188]
+              - img "Logo" [ref=e190]
+              - img "Logo" [ref=e192]
+              - img "Logo" [ref=e194]
+              - img "Logo" [ref=e196]
+              - img "Logo" [ref=e198]
+              - img "Logo" [ref=e200]
+              - img "Logo" [ref=e202]
+              - img "Logo" [ref=e204]
+              - img "Logo" [ref=e206]
+              - img "Logo" [ref=e208]
+              - img "Logo" [ref=e210]
+              - img "Logo" [ref=e212]
+              - img "Logo" [ref=e214]
+              - img "Logo" [ref=e216]
+              - img "Logo" [ref=e218]
+              - img "Logo" [ref=e220]
+              - img "Logo" [ref=e222]
+              - img "Logo" [ref=e224]
+              - img "Logo" [ref=e226]
+              - img "Logo" [ref=e228]
+              - img "Logo" [ref=e230]
+              - img "Logo" [ref=e232]
+              - img "Logo" [ref=e234]
+              - img "Logo" [ref=e236]
+              - img "Logo" [ref=e238]
+              - img "Logo" [ref=e240]
+              - img "Logo" [ref=e242]
+              - img "Logo" [ref=e244]
+              - img "Logo" [ref=e246]
+              - img "Logo" [ref=e248]
+              - img "Logo" [ref=e250]
+              - img "Logo" [ref=e252]
+              - img "Logo" [ref=e254]
+              - img "Logo" [ref=e256]
+              - img "Logo" [ref=e258]
+              - img "Logo" [ref=e260]
+              - img "Logo" [ref=e262]
+              - img "Logo" [ref=e264]
+              - img "Logo" [ref=e266]
+              - img "Logo" [ref=e268]
+              - img "Logo" [ref=e270]
+              - img "Logo" [ref=e272]
+              - img "Logo" [ref=e274]
+              - img "Logo" [ref=e276]
+              - img "Logo" [ref=e278]
+              - img "Logo" [ref=e280]
+              - img "Logo" [ref=e282]
+              - img "Logo" [ref=e284]
+              - img "Logo" [ref=e286]
+              - img "Logo" [ref=e288]
+        - generic [ref=e290]:
+          - heading "Trending on LoopNet" [level=2] [ref=e292]
+          - generic [ref=e293]:
+            - generic [ref=e294]:
+              - generic "For Lease" [ref=e296] [cursor=pointer]
+              - generic "For Sale" [ref=e298] [cursor=pointer]
+              - generic "Auctions" [ref=e300] [cursor=pointer]
+            - link "See More" [ref=e302] [cursor=pointer]:
+              - /url: https://www.loopnet.com/search/commercial-real-estate/usa/for-lease
+          - generic [ref=e303]:
+            - generic [ref=e305]:
+              - article [ref=e306]:
+                - link [ref=e307] [cursor=pointer]:
+                  - /url: https://www.loopnet.com/Listing/3515-Harbor-Blvd-Costa-Mesa-CA/18114793/
+                - generic [ref=e308]:
+                  - img [ref=e309]
+                  - generic [ref=e310]: Office
+                  - generic [ref=e312] [cursor=pointer]:  
+                - list [ref=e314]:
+                  - listitem [ref=e315]: From $21.48 SF/YR
+                  - listitem [ref=e316]: 3515 Harbor Blvd
+                  - listitem [ref=e317]: Costa Mesa, CA 92626
+                  - listitem [ref=e318]: Up to 66,400 SF
+              - article [ref=e319]:
+                - link [ref=e320] [cursor=pointer]:
+                  - /url: https://www.loopnet.com/Listing/600-17th-St-Denver-CO/7973491/
+                - generic [ref=e321]:
+                  - img [ref=e322]
+                  - generic [ref=e323]: Coworking
+                  - generic [ref=e325] [cursor=pointer]:  
+                - list [ref=e327]:
+                  - listitem [ref=e328]: From $58.80 SF/YR
+                  - listitem [ref=e329]: 600 17th St
+                  - listitem [ref=e330]: Denver, CO 80202
+                  - listitem [ref=e331]: Up to 800 SF
+              - article [ref=e332]:
+                - link [ref=e333] [cursor=pointer]:
+                  - /url: https://www.loopnet.com/Listing/2300-E-Kenosha-St-Broken-Arrow-OK/23697240/
+                - generic [ref=e334]:
+                  - img [ref=e335]
+                  - generic [ref=e336]: Retail
+                  - generic [ref=e338] [cursor=pointer]:  
+                - list [ref=e340]:
+                  - listitem [ref=e341]: From $14 SF/YR
+                  - listitem [ref=e342]: 2300 E Kenosha St
+                  - listitem [ref=e343]: Broken Arrow, OK 74012
+                  - listitem [ref=e344]: Up to 62,000 SF
+              - article [ref=e345]:
+                - link [ref=e346] [cursor=pointer]:
+                  - /url: https://www.loopnet.com/Listing/145-S-San-Fernando-Blvd-Burbank-CA/34554418/
+                - generic [ref=e347]:
+                  - img [ref=e348]
+                  - generic [ref=e349]: Restaurant
+                  - generic [ref=e351] [cursor=pointer]:  
+                - list [ref=e353]:
+                  - listitem [ref=e354]: From $36 SF/YR
+                  - listitem [ref=e355]: 145 S San Fernando Blvd
+                  - listitem [ref=e356]: Burbank, CA 91502
+                  - listitem [ref=e357]: Up to 9,800 SF
+              - article [ref=e358]:
+                - link [ref=e359] [cursor=pointer]:
+                  - /url: https://www.loopnet.com/Listing/2111-NW-141st-St-Opa-locka-FL/30340496/
+                - generic [ref=e360]:
+                  - img [ref=e361]
+                  - generic [ref=e362]: Land
+                  - generic [ref=e364] [cursor=pointer]:  
+                - list [ref=e366]:
+                  - listitem [ref=e367]: From $5.50 SF/YR
+                  - listitem [ref=e368]: 2111 NW 141st St
+                  - listitem [ref=e369]: Opa-locka, FL 33054
+                  - listitem [ref=e370]: 1.70 AC
+              - article [ref=e371]:
+                - link [ref=e372] [cursor=pointer]:
+                  - /url: https://www.loopnet.com/Listing/2408-2488-E-81st-St-Tulsa-OK/4175432/
+                - generic [ref=e373]:
+                  - img [ref=e374]
+                  - generic [ref=e375]: Medical
+                  - generic [ref=e377] [cursor=pointer]:  
+                - list [ref=e379]:
+                  - listitem [ref=e380]: From $14 SF/YR
+                  - listitem [ref=e381]: 2408-2488 E 81st St
+                  - listitem [ref=e382]: Tulsa, OK 74137
+                  - listitem [ref=e383]: Up to 338,000 SF
+              - article [ref=e384]:
+                - link [ref=e385] [cursor=pointer]:
+                  - /url: https://www.loopnet.com/Listing/300-E-Godfrey-Ave-Philadelphia-PA/8892636/
+                - generic [ref=e386]:
+                  - img [ref=e387]
+                  - generic [ref=e388]: Industrial
+                  - generic [ref=e390] [cursor=pointer]:  
+                - list [ref=e392]:
+                  - listitem [ref=e393]: From $3.95 SF/YR
+                  - listitem [ref=e394]: 300 E Godfrey Ave
+                  - listitem [ref=e395]: Philadelphia, PA 19120
+                  - listitem [ref=e396]: Up to 46,800 SF
+              - article [ref=e397]:
+                - link [ref=e398] [cursor=pointer]:
+                  - /url: https://www.loopnet.com/Listing/2744-E-11th-St-Oakland-CA/27975368/
+                - generic [ref=e399]:
+                  - img [ref=e400]
+                  - generic [ref=e401]: Flex
+                  - generic [ref=e403] [cursor=pointer]:  
+                - list [ref=e405]:
+                  - listitem [ref=e406]: From $2.65 SF/YR
+                  - listitem [ref=e407]: 2744 E 11th St
+                  - listitem [ref=e408]: Oakland, CA 94601
+                  - listitem [ref=e409]: Up to 17,500 SF
+            - text:                                
+        - generic [ref=e411]:
+          - generic [ref=e412]:
+            - heading "Discover Your Next Investment at Auction" [level=2] [ref=e413]
+            - link "Learn More About Auctions" [ref=e414] [cursor=pointer]:
+              - /url: /cre-explained/auctions/
+          - generic [ref=e416]:
+            - generic [ref=e417]:
+              - generic [ref=e418]:
+                - generic [ref=e419]: 
+                - heading "Upcoming" [level=3] [ref=e420]
+              - generic [ref=e421]:
+                - heading "Industrial" [level=3] [ref=e422]
+                - paragraph [ref=e423]: Bell Gardens,CA
+              - generic [ref=e424]:
+                - generic [ref=e425]:
+                  - generic [ref=e428]:
+                    - generic [ref=e430]: "3"
+                    - generic [ref=e432]: d
+                    - generic [ref=e434]: "17"
+                    - generic [ref=e436]: h
+                    - generic [ref=e438]: "5"
+                    - generic [ref=e440]: m
+                  - paragraph [ref=e441]: Auction Starts
+                - generic [ref=e442]:
+                  - heading "$1,850,000" [level=3] [ref=e443]
+                  - paragraph [ref=e444]: Starting Bid
+            - generic [ref=e446]:
+              - generic [ref=e448]:
+                - link "More details for 6760 Foster Bridge Blvd, Bell Gardens, CA - Industrial for Sale" [ref=e449] [cursor=pointer]:
+                  - /url: /Listing/6760-Foster-Bridge-Blvd-Bell-Gardens-CA/35706424/
+                - link "More details for 8700 N Stemmons Fwy, Dallas, TX - Office for Sale" [ref=e450] [cursor=pointer]:
+                  - /url: /Listing/8700-N-Stemmons-Fwy-Dallas-TX/39195585/
+              - generic:
+                - text: 
+                - button "" [ref=e451] [cursor=pointer]
+          - generic [ref=e452]:
+            - paragraph [ref=e454]: Identify and bid on quality assets through our transparent and competitive platform—all online. Join the investors worldwide who have partnered with us to successfully transact 11,000+ properties.
+            - generic [ref=e455]:
+              - generic [ref=e456]: 
+              - generic [ref=e457]:
+                - heading "Next Event | April 27th" [level=3] [ref=e458]
+                - link "See Available Listings" [ref=e459] [cursor=pointer]:
+                  - /url: https://www.loopnet.com/search/commercial-real-estate/usa/auctions/?aeid=323
+        - generic [ref=e460]:
+          - heading "Explore Popular Cities" [level=2] [ref=e462]
+          - generic [ref=e464]:
+            - generic "US Cities" [ref=e466] [cursor=pointer]
+            - generic "International Cities" [ref=e468] [cursor=pointer]
+          - generic [ref=e469]:
+            - generic [ref=e471]:
+              - generic [ref=e473]:
+                - generic [ref=e474]:
+                  - link "New York City Commercial Real Estate for Lease" [ref=e476] [cursor=pointer]:
+                    - /url: https://www.loopnet.com/search/commercial-real-estate/new-york-ny/for-lease/
+                  - link "New York City" [ref=e477] [cursor=pointer]:
+                    - /url: https://www.loopnet.com/search/commercial-real-estate/new-york-ny/for-lease/
+                - generic [ref=e478]:
+                  - link "Los Angeles Commercial Real Estate for Lease" [ref=e480] [cursor=pointer]:
+                    - /url: https://www.loopnet.com/search/commercial-real-estate/los-angeles-ca/for-lease/
+                  - link "Los Angeles" [ref=e481] [cursor=pointer]:
+                    - /url: https://www.loopnet.com/search/commercial-real-estate/los-angeles-ca/for-lease/
+                - generic [ref=e482]:
+                  - link "Chicago Commercial Real Estate for Lease" [ref=e484] [cursor=pointer]:
+                    - /url: https://www.loopnet.com/search/commercial-real-estate/chicago-il/for-lease/
+                  - link "Chicago" [ref=e485] [cursor=pointer]:
+                    - /url: https://www.loopnet.com/search/commercial-real-estate/chicago-il/for-lease/
+                - generic [ref=e486]:
+                  - link "Washington D.C. Commercial Real Estate for Lease" [ref=e488] [cursor=pointer]:
+                    - /url: https://www.loopnet.com/search/commercial-real-estate/washington-dc/for-lease/
+                  - link "Washington D.C." [ref=e489] [cursor=pointer]:
+                    - /url: https://www.loopnet.com/search/commercial-real-estate/washington-dc/for-lease/
+                - generic [ref=e490]:
+                  - link "Miami Commercial Real Estate for Lease" [ref=e492] [cursor=pointer]:
+                    - /url: https://www.loopnet.com/search/commercial-real-estate/miami-fl/for-lease/
+                  - link "Miami" [ref=e493] [cursor=pointer]:
+                    - /url: https://www.loopnet.com/search/commercial-real-estate/miami-fl/for-lease/
+                - generic [ref=e494]:
+                  - link "San Francisco Commercial Real Estate for Lease" [ref=e496] [cursor=pointer]:
+                    - /url: https://www.loopnet.com/search/commercial-real-estate/san-francisco-ca/for-lease/
+                  - link "San Francisco" [ref=e497] [cursor=pointer]:
+                    - /url: https://www.loopnet.com/search/commercial-real-estate/san-francisco-ca/for-lease/
+                - generic [ref=e498]:
+                  - link "Boston Commercial Real Estate for Lease" [ref=e500] [cursor=pointer]:
+                    - /url: https://www.loopnet.com/search/commercial-real-estate/boston-ma/for-lease/
+                  - link "Boston" [ref=e501] [cursor=pointer]:
+                    - /url: https://www.loopnet.com/search/commercial-real-estate/boston-ma/for-lease/
+                - generic [ref=e502]:
+                  - link "Las Vegas Commercial Real Estate for Lease" [ref=e504] [cursor=pointer]:
+                    - /url: https://www.loopnet.com/search/commercial-real-estate/las-vegas-nv/for-lease/
+                  - link "Las Vegas" [ref=e505] [cursor=pointer]:
+                    - /url: https://www.loopnet.com/search/commercial-real-estate/las-vegas-nv/for-lease/
+                - generic [ref=e506]:
+                  - link "Dallas Commercial Real Estate for Lease" [ref=e508] [cursor=pointer]:
+                    - /url: https://www.loopnet.com/search/commercial-real-estate/dallas-tx/for-lease/
+                  - link "Dallas" [ref=e509] [cursor=pointer]:
+                    - /url: https://www.loopnet.com/search/commercial-real-estate/dallas-tx/for-lease/
+                - generic [ref=e510]:
+                  - link "Atlanta Commercial Real Estate for Lease" [ref=e512] [cursor=pointer]:
+                    - /url: https://www.loopnet.com/search/commercial-real-estate/atlanta-ga/for-lease/
+                  - link "Atlanta" [ref=e513] [cursor=pointer]:
+                    - /url: https://www.loopnet.com/search/commercial-real-estate/atlanta-ga/for-lease/
+                - generic [ref=e514]:
+                  - link "Denver Commercial Real Estate for Lease" [ref=e516] [cursor=pointer]:
+                    - /url: https://www.loopnet.com/search/commercial-real-estate/denver-co/for-lease/
+                  - link "Denver" [ref=e517] [cursor=pointer]:
+                    - /url: https://www.loopnet.com/search/commercial-real-estate/denver-co/for-lease/
+                - generic [ref=e518]:
+                  - link "Philadelphia Commercial Real Estate for Lease" [ref=e520] [cursor=pointer]:
+                    - /url: https://www.loopnet.com/search/commercial-real-estate/philadelphia-pa/for-lease/
+                  - link "Philadelphia" [ref=e521] [cursor=pointer]:
+                    - /url: https://www.loopnet.com/search/commercial-real-estate/philadelphia-pa/for-lease/
+              - button "" [ref=e522] [cursor=pointer]
+            - text: 
+        - generic [ref=e525]:
+          - heading "Join LoopNet" [level=3] [ref=e526]
+          - paragraph [ref=e527]: Track properties, get real-time alerts, save time on future inquiries, and more with a free LoopNet account
+          - button "Log In / Sign Up" [ref=e528] [cursor=pointer]
+        - generic [ref=e531]:
+          - generic [ref=e534]:
+            - heading "Determine your Space Needs" [level=3] [ref=e535]
+            - generic [ref=e536]:
+              - paragraph [ref=e537]: Use our space calculator to find out how much square footage you need.
+              - link "Office Space Calculator" [ref=e538] [cursor=pointer]:
+                - /url: https://www.loopnet.com/cre-explained/tools/office-space-calculator
+          - generic [ref=e541]:
+            - heading "Find a Broker" [level=3] [ref=e542]
+            - generic [ref=e543]:
+              - paragraph [ref=e544]: Search for brokers in your area with information like bios, listings, specialties and more.
+              - link "Search for a Broker" [ref=e545] [cursor=pointer]:
+                - /url: https://www.loopnet.com/commercial-real-estate-brokers
+        - generic [ref=e546]:
+          - generic [ref=e547]:
+            - heading "Commercial Real Estate Explained" [level=2] [ref=e548]
+            - link "More Articles" [ref=e550] [cursor=pointer]:
+              - /url: https://www.loopnet.com/cre-explained/
+          - generic [ref=e552]:
+            - generic [ref=e554]:
+              - link "Commercial Property Valuation Understand Core Valuation Methods, Prevent Mistakes, and Use Our Instant Value Estimator" [ref=e556] [cursor=pointer]:
+                - /url: https://www.loopnet.com/cre-explained/tools/commercial-property-valuation/
+                - generic [ref=e558]:
+                  - generic [ref=e559]: Commercial Property Valuation
+                  - generic [ref=e560]: Understand Core Valuation Methods, Prevent Mistakes, and Use Our Instant Value Estimator
+              - link "Types of Commercial Real Estate Investment Properties Understanding commercial properties and their investment potential" [ref=e562] [cursor=pointer]:
+                - /url: https://www.loopnet.com/cre-explained/investing/types-of-commercial-real-estate/
+                - generic [ref=e564]:
+                  - generic [ref=e565]: Types of Commercial Real Estate Investment Properties
+                  - generic [ref=e566]: Understanding commercial properties and their investment potential
+              - link "The 3 Most Common Types of Commercial Leases Understanding Gross, Net, and Percentage Lease Structures and Their Impact on Your Business" [ref=e568] [cursor=pointer]:
+                - /url: https://www.loopnet.com/cre-explained/finance/the-3-most-common-types-of-commercial-leases/
+                - generic [ref=e570]:
+                  - generic [ref=e571]: The 3 Most Common Types of Commercial Leases
+                  - generic [ref=e572]: Understanding Gross, Net, and Percentage Lease Structures and Their Impact on Your Business
+              - 'link "Multifamily Investing 101: Strategies and Metrics A practical, end to end blueprint outlining essential strategies, financial metrics, and management techniques for successful multifamily investing." [ref=e574] [cursor=pointer]':
+                - /url: https://www.loopnet.com/cre-explained/investing/multifamily-investing-101/
+                - generic [ref=e576]:
+                  - generic [ref=e577]: "Multifamily Investing 101: Strategies and Metrics"
+                  - generic [ref=e578]: A practical, end to end blueprint outlining essential strategies, financial metrics, and management techniques for successful multifamily investing.
+              - link "Commercial vs. Residential Real Estate Investing Understanding the Differences, Benefits, and Risks of Commercial and Residential Real Estate Investing" [ref=e580] [cursor=pointer]:
+                - /url: https://www.loopnet.com/cre-explained/getting-started/commercial-vs-residential-real-estate-investing/
+                - generic [ref=e582]:
+                  - generic [ref=e583]: Commercial vs. Residential Real Estate Investing
+                  - generic [ref=e584]: Understanding the Differences, Benefits, and Risks of Commercial and Residential Real Estate Investing
+              - 'link "How to Buy Commercial Property: A Step-by-Step Guide Learn the essential steps for evaluating, financing, and purchasing commercial real estate with confidence" [ref=e586] [cursor=pointer]':
+                - /url: https://www.loopnet.com/cre-explained/investing/how-to-buy-commercial-property/
+                - generic [ref=e588]:
+                  - generic [ref=e589]: "How to Buy Commercial Property: A Step-by-Step Guide"
+                  - generic [ref=e590]: Learn the essential steps for evaluating, financing, and purchasing commercial real estate with confidence
+              - link "Commercial Real Estate Investment Strategies Essential Guidelines for Success in Commercial Property Investment" [ref=e592] [cursor=pointer]:
+                - /url: https://www.loopnet.com/cre-explained/investing/cre-investing/
+                - generic [ref=e594]:
+                  - generic [ref=e595]: Commercial Real Estate Investment Strategies
+                  - generic [ref=e596]: Essential Guidelines for Success in Commercial Property Investment
+              - link "10 Reasons to Hire a Commercial Real Estate Broker A Tenant Rep Can Help Your Business Find and Execute the Perfect Lease" [ref=e598] [cursor=pointer]:
+                - /url: https://www.loopnet.com/cre-explained/getting-started/10-reasons-to-hire-a-commercial-real-estate-broker/
+                - generic [ref=e600]:
+                  - generic [ref=e601]: 10 Reasons to Hire a Commercial Real Estate Broker
+                  - generic [ref=e602]: A Tenant Rep Can Help Your Business Find and Execute the Perfect Lease
+            - button "" [ref=e603] [cursor=pointer]
+        - generic [ref=e606]:
+          - generic [ref=e607]:
+            - paragraph [ref=e608]: "In the Loop: A Commercial Real Estate Podcast"
+            - paragraph [ref=e609]: Explore bold ideas and insights about how office space is evolving.
+          - generic [ref=e611]:
+            - paragraph [ref=e613]: "Listen on:"
+            - img [ref=e614]
+            - img [ref=e615]
+            - img [ref=e616]
+            - img [ref=e617]
+          - paragraph [ref=e619]:
+            - link "Click Here to Tune In" [ref=e620] [cursor=pointer]:
+              - /url: https://www.loopnet.com/cre-explained/podcasts/in-the-loop
+        - generic [ref=e624]:
+          - paragraph [ref=e626]: LoopNet Listings Lease or Sell 14% Faster*
+          - generic [ref=e627]:
+            - generic [ref=e628]:
+              - img [ref=e629]
+              - generic [ref=e630]:
+                - paragraph [ref=e631]: Right Audience
+                - paragraph [ref=e632]: 96% of the Fortune 1000 search on LoopNet
+            - generic [ref=e633]:
+              - img [ref=e634]
+              - generic [ref=e635]:
+                - paragraph [ref=e636]: Engage Prospects
+                - paragraph [ref=e637]: Stunning photography, videos and drone shots
+            - generic [ref=e638]:
+              - img [ref=e639]
+              - generic [ref=e640]:
+                - paragraph [ref=e641]: More Opportunity
+                - paragraph [ref=e642]: Find a tenant or buyer, faster than before
+          - paragraph [ref=e644]:
+            - link "Explore Marketing Solutions" [ref=e645] [cursor=pointer]:
+              - /url: /solutions/
+          - paragraph [ref=e647]: "*Based on internal analysis comparing properties advertised on LoopNet to properties listed only on CoStar."
+        - generic [ref=e648]:
+          - generic [ref=e650]: "Commercial Real Estate Fundamentals: Essential Questions for Investors & Businesses"
+          - generic [ref=e651]:
+            - generic [ref=e652]:
+              - generic [ref=e653] [cursor=pointer]:
+                - generic [ref=e654]: Is LoopNet Available for International Property Searches?
+                - img [ref=e656]
+              - paragraph [ref=e659]:
+                - text: Yes,
+                - link "LoopNet operates globally" [ref=e660] [cursor=pointer]:
+                  - /url: https://www.loopnet.com/cre-explained/investing/loopnets-international-presence/
+                - text: ", with dedicated platforms for commercial real estate in the"
+                - link "UK" [ref=e661] [cursor=pointer]:
+                  - /url: https://www.loopnet.co.uk/
+                - text: ","
+                - link "Canada" [ref=e662] [cursor=pointer]:
+                  - /url: https://www.loopnet.ca/
+                - text: ","
+                - link "France" [ref=e663] [cursor=pointer]:
+                  - /url: https://www.loopnet.fr/
+                - text: ", and"
+                - link "Spain" [ref=e664] [cursor=pointer]:
+                  - /url: https://www.loopnet.es/
+                - text: . These country specific versions offer localized commercial property listings and search capabilities.
+            - generic [ref=e666] [cursor=pointer]:
+              - generic [ref=e667]: Does LoopNet offer educational resources to help investors?
+              - img [ref=e669]
+            - generic [ref=e672] [cursor=pointer]:
+              - generic [ref=e673]: "Office Space or Coworking: Which Fits Your Business Needs?"
+              - img [ref=e675]
+            - generic [ref=e678] [cursor=pointer]:
+              - generic [ref=e679]: What Should I Know Before Investing in Multifamily Properties?
+              - img [ref=e681]
+      - generic [ref=e683]:
+        - generic [ref=e685]:
+          - generic "For Sale" [ref=e687] [cursor=pointer]
+          - generic "For Lease" [ref=e689] [cursor=pointer]
+          - generic "Coworking" [ref=e691] [cursor=pointer]
+          - generic "Auctions" [ref=e693] [cursor=pointer]
+          - generic "Investment Tools & Guides" [ref=e695] [cursor=pointer]
+          - generic "International" [ref=e697] [cursor=pointer]
+        - list [ref=e700]:
+          - listitem [ref=e701]:
+            - link "Office Buildings for Sale" [ref=e702] [cursor=pointer]:
+              - /url: /search/office-buildings/usa/for-sale/
+          - listitem [ref=e703]:
+            - link "Retail Buildings for Sale" [ref=e704] [cursor=pointer]:
+              - /url: /search/retail-properties/usa/for-sale/
+          - listitem [ref=e705]:
+            - link "Restaurants for Sale" [ref=e706] [cursor=pointer]:
+              - /url: /search/restaurants/usa/for-sale/
+          - listitem [ref=e707]:
+            - link "Land for Sale" [ref=e708] [cursor=pointer]:
+              - /url: /search/land/usa/for-sale/
+          - listitem [ref=e709]:
+            - link "Multifamily Apartments for Sale" [ref=e710] [cursor=pointer]:
+              - /url: /search/multifamily-properties/usa/for-sale/
+          - listitem [ref=e711]:
+            - link "Austin Land for Sale" [ref=e712] [cursor=pointer]:
+              - /url: /search/land/austin-tx/for-sale/
+          - listitem [ref=e713]:
+            - link "California Land for Sale" [ref=e714] [cursor=pointer]:
+              - /url: /search/land/ca/for-sale/
+          - listitem [ref=e715]:
+            - link "Florida Land for Sale" [ref=e716] [cursor=pointer]:
+              - /url: /search/land/fl/for-sale/
+          - listitem [ref=e717]:
+            - link "New York Apartment Buildings for Sale" [ref=e718] [cursor=pointer]:
+              - /url: /search/apartment-buildings/ny/for-sale/
+          - listitem [ref=e719]:
+            - link "Texas Farms for Sale" [ref=e720] [cursor=pointer]:
+              - /url: /search/farms/tx/for-sale/
+          - listitem [ref=e721]:
+            - link "Texas Land for Sale" [ref=e722] [cursor=pointer]:
+              - /url: /search/land/tx/for-sale/
+          - listitem [ref=e723]:
+            - link "Apartment Buildings for Sale" [ref=e724] [cursor=pointer]:
+              - /url: /search/apartment-buildings/usa/for-sale/
+          - listitem [ref=e725]:
+            - link "Auto Shops for Sale" [ref=e726] [cursor=pointer]:
+              - /url: /search/auto-shops/usa/for-sale/
+          - listitem [ref=e727]:
+            - link "Car Washes for Sale" [ref=e728] [cursor=pointer]:
+              - /url: /search/car-washes/usa/for-sale/
+          - listitem [ref=e729]:
+            - link "Churches for Sale" [ref=e730] [cursor=pointer]:
+              - /url: /search/churches/usa/for-sale/
+          - listitem [ref=e731]:
+            - link "Data Centers for Sale" [ref=e732] [cursor=pointer]:
+              - /url: /search/telecom-and-call-centers/usa/for-sale/
+          - listitem [ref=e733]:
+            - link "Drive-through Restaurants for Sale" [ref=e734] [cursor=pointer]:
+              - /url: /search/listings/drive-through-restaurants/usa/for-sale/
+          - listitem [ref=e735]:
+            - link "Flex Space for Sale" [ref=e736] [cursor=pointer]:
+              - /url: /search/flex-space/usa/for-sale/
+          - listitem [ref=e737]:
+            - link "Gas Stations for Sale" [ref=e738] [cursor=pointer]:
+              - /url: /search/gas-stations/usa/for-sale/
+          - listitem [ref=e739] [cursor=pointer]: View More
+  - text:    
+  - generic [ref=e741]:
+    - generic [ref=e744]:
+      - img "LoopNet™" [ref=e745]
+      - paragraph [ref=e746]: Connect with us
+      - list [ref=e747]:
+        - listitem [ref=e748]:
+          - link "" [ref=e749] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/loopnet
+        - listitem [ref=e750]:
+          - link "" [ref=e751] [cursor=pointer]:
+            - /url: https://www.facebook.com/LoopNet
+        - listitem [ref=e752]:
+          - link "" [ref=e753] [cursor=pointer]:
+            - /url: https://www.instagram.com/loopnet/
+        - listitem [ref=e754]:
+          - link "" [ref=e755] [cursor=pointer]:
+            - /url: https://www.youtube.com/loopnet
+        - listitem [ref=e756]:
+          - link "" [ref=e757] [cursor=pointer]:
+            - /url: https://www.tiktok.com/@loopnet_
+      - paragraph [ref=e758]: © 2026 CoStar Group
+      - generic [ref=e759]:
+        - link "Download the LoopNet Commercial Real Estate iOS App from the Apple App Store" [ref=e760] [cursor=pointer]:
+          - /url: https://itunes.apple.com/us/app/loopnet-commercial-real-estate/id349561448?mt=8
+        - link "Download the LoopNet Commercial Real Estate Android App from Google Play" [ref=e761] [cursor=pointer]:
+          - /url: https://play.google.com/store/apps/details?id=com.loopnet.android&feature=nav_result#?t=W251bGwsMSwxLDMsImNvbS5sb29wbmV0LmFuZHJvaWQiXQ
+    - generic [ref=e762]:
+      - generic [ref=e763]:
+        - heading "Search" [level=5] [ref=e764]
+        - list [ref=e765]:
+          - listitem [ref=e766]:
+            - link "Properties For Sale" [ref=e767] [cursor=pointer]:
+              - /url: https://www.loopnet.com/search/commercial-real-estate/usa/for-sale/
+          - listitem [ref=e768]:
+            - link "Properties For Lease" [ref=e769] [cursor=pointer]:
+              - /url: https://www.loopnet.com/search/commercial-real-estate/usa/for-lease/
+          - listitem [ref=e770]:
+            - link "Businesses For Sale" [ref=e771] [cursor=pointer]:
+              - /url: https://www.loopnet.com/biz/businesses-for-sale
+          - listitem [ref=e772]:
+            - link "Find a Broker" [ref=e773] [cursor=pointer]:
+              - /url: https://www.loopnet.com/commercial-real-estate-brokers/
+      - generic [ref=e774]:
+        - heading "Products & Services" [level=5] [ref=e775]
+        - list [ref=e776]:
+          - listitem [ref=e777]:
+            - link "Advertise With Us" [ref=e778] [cursor=pointer]:
+              - /url: https://www.loopnet.com/solutions
+          - listitem [ref=e779]:
+            - link "LoopLink" [ref=e780] [cursor=pointer]:
+              - /url: https://www.loopnet.com/solutions/products/looplink
+          - listitem [ref=e781]:
+            - link "Help" [ref=e782] [cursor=pointer]:
+              - /url: https://www.loopnet.com/solutions/help
+      - generic [ref=e783]:
+        - heading "Marketplace" [level=5] [ref=e784]
+        - list [ref=e785]:
+          - listitem [ref=e786]:
+            - link "Showcase" [ref=e787] [cursor=pointer]:
+              - /url: https://www.showcase.com/
+          - listitem [ref=e788]:
+            - link "CityFeet" [ref=e789] [cursor=pointer]:
+              - /url: https://www.cityfeet.com/
+          - listitem [ref=e790]:
+            - link "Bureaux Locaux" [ref=e791] [cursor=pointer]:
+              - /url: https://www.bureauxlocaux.com/
+          - listitem [ref=e792]:
+            - link "Land.com" [ref=e793] [cursor=pointer]:
+              - /url: https://www.land.com/
+          - listitem [ref=e794]:
+            - link "BizBuySell" [ref=e795] [cursor=pointer]:
+              - /url: https://www.bizbuysell.com/
+          - listitem [ref=e796]:
+            - link "Apartments.com" [ref=e797] [cursor=pointer]:
+              - /url: https://www.apartments.com/
+          - listitem [ref=e798]:
+            - link "Homes.com" [ref=e799] [cursor=pointer]:
+              - /url: https://www.homes.com/
+      - generic [ref=e800]:
+        - heading "Resources" [level=5] [ref=e801]
+        - list [ref=e802]:
+          - listitem [ref=e803]:
+            - link "Contact Us" [ref=e804] [cursor=pointer]:
+              - /url: https://www.loopnet.com/solutions/contact-us
+          - listitem [ref=e805]:
+            - link "Mobile" [ref=e806] [cursor=pointer]:
+              - /url: https://www.loopnet.com/solutions/native-mobile-app
+          - listitem [ref=e807]:
+            - link "Site Map" [ref=e808] [cursor=pointer]:
+              - /url: /sitemap/sale/commercial-real-estate/
+          - listitem [ref=e809]:
+            - link "CRE Explained" [ref=e810] [cursor=pointer]:
+              - /url: /cre-explained/
+          - listitem [ref=e811]:
+            - link "Commercial Terms" [ref=e812] [cursor=pointer]:
+              - /url: /cre-explained/getting-started/commercial-real-estate-terms/
+      - generic [ref=e813]:
+        - heading "Company" [level=5] [ref=e814]
+        - list [ref=e815]:
+          - listitem [ref=e816]:
+            - link "About Us" [ref=e817] [cursor=pointer]:
+              - /url: https://www.loopnet.com/solutions/about-us
+          - listitem [ref=e818]:
+            - link "Careers" [ref=e819] [cursor=pointer]:
+              - /url: https://careers.costargroup.com/careers?query=LoopNet&pid=446714520102&domain=costar.com&sort_by=relevance&triggerGoButton=false
+          - listitem [ref=e820]:
+            - link "Terms of Use" [ref=e821] [cursor=pointer]:
+              - /url: https://www.loopnet.com/solutions/LoopNetTerms-of-Use
+          - listitem [ref=e822]:
+            - link "Privacy Notice" [ref=e823] [cursor=pointer]:
+              - /url: https://www.costar.com/about/privacy-notice
+          - listitem [ref=e824]:
+            - link "Cookie Policy" [ref=e825] [cursor=pointer]:
+              - /url: https://www.costar.com/about/cookie-policy
+          - listitem [ref=e826]:
+            - link "Exercise Your Rights" [ref=e827] [cursor=pointer]:
+              - /url: "https://privacy.costar.com/DSAR-submission/ "
+          - listitem [ref=e828]:
+            - link "Licensing" [ref=e829] [cursor=pointer]:
+              - /url: https://www.ten-x.com/company/legal/licensing
+          - listitem [ref=e830]:
+            - link "Accessibility Commitment" [ref=e831] [cursor=pointer]:
+              - /url: https://www.loopnet.com/about/accessibility

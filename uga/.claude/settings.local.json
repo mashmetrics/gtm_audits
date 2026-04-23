@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -oE '\"(name|eventName)\":\"[^\"](1, 100)\"' \"C:\\\\Users\\\\sydtr\\\\Desktop\\\\contract_work\\\\mashmetrics\\\\gtm_audits\\\\uga\\\\gtm.js\")"
+    ]
+  }
+}

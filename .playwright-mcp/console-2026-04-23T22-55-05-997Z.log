@@ -1,0 +1,72 @@
+[     634ms] [WARNING] Google Maps JavaScript API has been loaded directly without loading=async. This can result in suboptimal performance. For best-practice loading patterns please see https://goo.gle/js-api-loading @ https://maps.googleapis.com/maps/api/js?key=AIzaSyAnYGyE3Th7oLcfOVj033hp99iFdlmwMxc&libraries=geometry,visualization,places:1454
+[     795ms] [LOG] Articles: initialize @ https://www.nature.org/etc.clientlibs/tnc/clientlibs/templates/homepage.min.ACSHASH7c6fd9bbe9f1e3dbbeb808ae133b1fc2.js:1
+[     798ms] [LOG] videoIframes: e.fn.init @ https://www.nature.org/etc.clientlibs/tnc/clientlibs/templates/homepage.min.ACSHASH7c6fd9bbe9f1e3dbbeb808ae133b1fc2.js:32
+[     812ms] [LOG] function(a,b){return new e.fn.init(a,b)} @ https://www.nature.org/etc.clientlibs/tnc/clientlibs/templates/homepage.min.ACSHASH7c6fd9bbe9f1e3dbbeb808ae133b1fc2.js:218
+[     815ms] [LOG] [true] @ https://www.nature.org/etc.clientlibs/tnc/clientlibs/common.min.ACSHASHb930dded9abc20364db248718f779489.js:5
+[     815ms] [LOG] header: JSHandle@node @ https://www.nature.org/etc.clientlibs/tnc/clientlibs/templates/homepage.min.ACSHASH7c6fd9bbe9f1e3dbbeb808ae133b1fc2.js:230
+[     815ms] [LOG] headerVersion:  1 @ https://www.nature.org/etc.clientlibs/tnc/clientlibs/templates/homepage.min.ACSHASH7c6fd9bbe9f1e3dbbeb808ae133b1fc2.js:230
+[     816ms] [LOG] Header Megamenu: initialize (jQuery:) function(a,b){return new e.fn.init(a,b)} @ https://www.nature.org/etc.clientlibs/tnc/clientlibs/templates/homepage.min.ACSHASH7c6fd9bbe9f1e3dbbeb808ae133b1fc2.js:230
+[     820ms] [LOG] Header: about to set variables and initialize @ https://www.nature.org/etc.clientlibs/tnc/clientlibs/templates/homepage.min.ACSHASH7c6fd9bbe9f1e3dbbeb808ae133b1fc2.js:280
+[     829ms] [LOG] function(a,b){return new e.fn.init(a,b)} @ https://www.nature.org/etc.clientlibs/tnc/clientlibs/templates/homepage.min.ACSHASH7c6fd9bbe9f1e3dbbeb808ae133b1fc2.js:671
+[     831ms] [LOG] FullBleedCTA: initialize @ https://www.nature.org/etc.clientlibs/tnc/clientlibs/templates/homepage.min.ACSHASH7c6fd9bbe9f1e3dbbeb808ae133b1fc2.js:752
+[     833ms] [LOG] VideoListing: initialize @ https://www.nature.org/etc.clientlibs/tnc/clientlibs/templates/homepage.min.ACSHASH7c6fd9bbe9f1e3dbbeb808ae133b1fc2.js:762
+[     834ms] [LOG] Interactive Tiles MicroModal config: {debugMode: true, disableFocus: true, disableScroll: true, onClose: , onShow: } @ https://www.nature.org/etc.clientlibs/tnc/clientlibs/templates/homepage.min.ACSHASH7c6fd9bbe9f1e3dbbeb808ae133b1fc2.js:780
+[     837ms] [WARNING] MicroModal: ❗Please specify at least one %c'micromodal-trigger' background-color: #f8f9fa;color: #50596c;font-weight: bold; data attribute. @ https://www.nature.org/etc.clientlibs/tnc/clientlibs/vendor.min.ACSHASH7b99867e75cafc3d75f73d0a7af662a8.js:6204
+[     838ms] [WARNING] %cExample: background-color: #f8f9fa;color: #50596c;font-weight: bold; <a href="#" data-micromodal-trigger="my-modal"></a> @ https://www.nature.org/etc.clientlibs/tnc/clientlibs/vendor.min.ACSHASH7b99867e75cafc3d75f73d0a7af662a8.js:6204
+[     851ms] [LOG] settings function(a,b){return new e.fn.init(a,b)} @ https://www.nature.org/etc.clientlibs/tnc/clientlibs/templates/homepage.min.ACSHASH7c6fd9bbe9f1e3dbbeb808ae133b1fc2.js:32
+[     852ms] [LOG] window.AblePlayerInstances: [] @ https://www.nature.org/etc.clientlibs/tnc/clientlibs/templates/homepage.min.ACSHASH7c6fd9bbe9f1e3dbbeb808ae133b1fc2.js:32
+[     876ms] [LOG] [Object, parsererror, SyntaxError: Unexpected end of JSON input
+    at parse (<anonymous>)
+    at ad (https://www.nature.…] @ https://www.nature.org/etc.clientlibs/tnc/clientlibs/common.min.ACSHASHb930dded9abc20364db248718f779489.js:5
+[     878ms] [LOG] [Object, parsererror, SyntaxError: Unexpected end of JSON input
+    at parse (<anonymous>)
+    at ad (https://www.nature.…] @ https://www.nature.org/etc.clientlibs/tnc/clientlibs/common.min.ACSHASHb930dded9abc20364db248718f779489.js:5
+[     978ms] [LOG] DonationLightbox: constructor @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[     978ms] [LOG] DonationLightbox: init @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[    1069ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[    1112ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[    1215ms] [LOG] Delegated click listener attached @ https://tags.tiqcdn.com/utag/tnc/global/prod/utag.js:146
+[    2982ms] [LOG] (geoloc) currentCountry: ind @ https://www.nature.org/etc.clientlibs/tnc/clientlibs/templates/homepage.min.ACSHASH7c6fd9bbe9f1e3dbbeb808ae133b1fc2.js:466
+[    2982ms] [LOG] (geoloc) currentRegion: ts @ https://www.nature.org/etc.clientlibs/tnc/clientlibs/templates/homepage.min.ACSHASH7c6fd9bbe9f1e3dbbeb808ae133b1fc2.js:466
+[    3088ms] TypeError: Cannot read properties of undefined (reading 'statesList')
+    at HTMLSelectElement.<anonymous> (https://www.nature.org/etc.clientlibs/tnc/clientlibs/templates/homepage.min.ACSHASH7c6fd9bbe9f1e3dbbeb808ae133b1fc2.js:465:62)
+    at HTMLSelectElement.dispatch (https://www.nature.org/etc.clientlibs/tnc/clientlibs/granite/jquery.min.ACSHASHbfdb13a2e88f52d5d58b8d2e9e48ef48.js:124:134)
+    at p.handle (https://www.nature.org/etc.clientlibs/tnc/clientlibs/granite/jquery.min.ACSHASHbfdb13a2e88f52d5d58b8d2e9e48ef48.js:120:113)
+    at Object.trigger (https://www.nature.org/etc.clientlibs/tnc/clientlibs/granite/jquery.min.ACSHASHbfdb13a2e88f52d5d58b8d2e9e48ef48.js:169:482)
+    at HTMLSelectElement.<anonymous> (https://www.nature.org/etc.clientlibs/tnc/clientlibs/granite/jquery.min.ACSHASHbfdb13a2e88f52d5d58b8d2e9e48ef48.js:171:72)
+    at e.each (https://www.nature.org/etc.clientlibs/tnc/clientlibs/granite/jquery.min.ACSHASHbfdb13a2e88f52d5d58b8d2e9e48ef48.js:50:99)
+    at e.fn.init.each (https://www.nature.org/etc.clientlibs/tnc/clientlibs/granite/jquery.min.ACSHASHbfdb13a2e88f52d5d58b8d2e9e48ef48.js:47:85)
+    at e.fn.init.trigger (https://www.nature.org/etc.clientlibs/tnc/clientlibs/granite/jquery.min.ACSHASHbfdb13a2e88f52d5d58b8d2e9e48ef48.js:171:48)
+    at https://www.nature.org/etc.clientlibs/tnc/clientlibs/templates/homepage.min.ACSHASH7c6fd9bbe9f1e3dbbeb808ae133b1fc2.js:468:61
+[    3699ms] [ERROR] Failed to load resource: net::ERR_CONNECTION_RESET @ https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=C89S8MDDQ966AV1CSJM0&lib=ttq:0
+[    3711ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[    3761ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[    3762ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[    3776ms] [INFO] Pinterest Tag Error: 'load' command was called multiple times.  Previously for tag id '%s', now for tag id '%s'. 2612695949950 2612695949950 @ https://s.pinimg.com/ct/lib/main.10d2511a.js:0
+[    4967ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[   61076ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[   61117ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[  121062ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[  121100ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[  181044ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[  181077ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[  241072ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[  241141ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[  301069ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[  301121ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[  361063ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[  361110ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[  421029ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[  421050ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[  481050ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[  481088ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[  542458ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[  542508ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[  601046ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[  601081ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[  661054ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[  661108ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[  721066ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[  721126ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[  781064ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0
+[  781107ms] [LOG] DonationLightbox: receiveMessage: event:  MessageEvent @ https://aaf1a18515da0e792f78-c27fdabe952dfc357fe25ebf5c8897ee.ssl.cf5.rackcdn.com/2246/donation-lightbox-parent.js:0

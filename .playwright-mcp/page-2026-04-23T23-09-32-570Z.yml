@@ -1,0 +1,364 @@
+- generic [active] [ref=e1]:
+  - alert [ref=e2]: Press Alt+1 for screen-reader mode, Alt+0 to cancel
+  - button "Use Website In a Screen-Reader Mode" [ref=e3]
+  - link "Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window" [ref=e4] [cursor=pointer]:
+    - /url: https://accessibe.com/blog/knowledgebase/screen-reader-guide
+  - generic:
+    - generic:
+      - region "Skip Links":
+        - generic:
+          - link "Skip to Content":
+            - /url: "#acsbContent"
+            - text: Skip to Content
+            - generic:
+              - generic: ↵
+              - text: ENTER
+  - dialog [ref=e5]:
+    - generic [ref=e6]:
+      - img [ref=e7]
+      - text: Simplify Text
+    - button [ref=e9] [cursor=pointer]:
+      - img [ref=e10]
+  - generic [ref=e15]:
+    - generic [ref=e16]:
+      - text: Cookies are important to the proper functioning of a site. To improve your experience, we use cookies to remember log-in details and provide secure log-in, collect statistics to optimize site functionality, and deliver content tailored to your interests. We want you to have control over the information we collect, which is why we are providing a cookie consent tool to set your own preferences. Otherwise, if you agree to our use of cookies, please continue using our website. To read more about our use of cookies, read our
+      - link "Cookie Notice" [ref=e17] [cursor=pointer]:
+        - /url: https://www.bmc.com/legal/cookie-notice.html
+      - text: .
+    - button "" [ref=e19] [cursor=pointer]
+  - generic [ref=e21]:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - navigation [ref=e22]:
+              - generic [ref=e23]:
+                - generic [ref=e24]:
+                  - link "BMC" [ref=e25] [cursor=pointer]:
+                    - /url: /
+                    - img "BMC" [ref=e26]
+                  - list [ref=e27]:
+                    - listitem [ref=e28]:
+                      - link "Free Trials & Demos" [ref=e29] [cursor=pointer]:
+                        - /url: /product-trials-demos.html
+                    - listitem [ref=e30]:
+                      - link "Request Pricing" [ref=e31] [cursor=pointer]:
+                        - /url: /forms/pricing-request.html
+                    - listitem [ref=e32]:
+                      - link "Contact Us" [ref=e33] [cursor=pointer]:
+                        - /url: "#"
+                    - listitem [ref=e34]:
+                      - button "English" [ref=e35] [cursor=pointer]:
+                        - generic [ref=e37]: English
+                    - listitem [ref=e38]:
+                      - button "Search" [ref=e39] [cursor=pointer]
+                - list [ref=e40]:
+                  - listitem [ref=e41]:
+                    - link "Solutions" [ref=e42] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=e43]:
+                    - link "Products" [ref=e44] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=e45]:
+                    - link "Partners" [ref=e46] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=e47]:
+                    - link "Support" [ref=e48] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=e49]:
+                    - link "About BMC" [ref=e50] [cursor=pointer]:
+                      - /url: "#"
+            - dialog "Language selector" [ref=e51]:
+              - button "Close language selector" [ref=e53] [cursor=pointer]:
+                - text: close
+                - img [ref=e55]
+              - generic [ref=e57]:
+                - heading "Select your language" [level=2] [ref=e60]
+                - listbox "Languages" [ref=e61]:
+                  - listitem [ref=e62]:
+                    - link "中文 (中国大陆)" [ref=e63] [cursor=pointer]:
+                      - /url: https://www.bmcsoftware.cn/
+                  - listitem [ref=e64]:
+                    - link "Deutsch" [ref=e65] [cursor=pointer]:
+                      - /url: https://www.bmcsoftware.de/
+                  - listitem [ref=e66]:
+                    - link "English" [ref=e67] [cursor=pointer]:
+                      - /url: https://www.bmc.com/
+                  - listitem [ref=e68]:
+                    - link "Español (Latinoamérica)" [ref=e69] [cursor=pointer]:
+                      - /url: https://www.bmcsoftware.es/
+                  - listitem [ref=e70]:
+                    - link "Français (France)" [ref=e71] [cursor=pointer]:
+                      - /url: https://www.bmcsoftware.fr/
+                  - listitem [ref=e72]:
+                    - link "日本語" [ref=e73] [cursor=pointer]:
+                      - /url: https://www.bmcsoftware.jp/
+                  - listitem [ref=e74]:
+                    - link "Português (Portugal)" [ref=e75] [cursor=pointer]:
+                      - /url: https://www.bmcsoftware.pt/
+                - paragraph [ref=e76]:
+                  - text: We use AI tools to help make our content available in multiple languages. Because these translations are automated, there may be some variation between the English and translated versions. The English version of this content is the official version.
+                  - link "Contact BMC" [ref=e77] [cursor=pointer]:
+                    - /url: /forms/contact-bmc.html
+                  - text: to talk to an expert who can answer any questions you may have.
+    - generic [ref=e78]:
+      - generic [ref=e79]:
+        - generic [ref=e80]:
+          - generic [ref=e83]:
+            - heading "BEFORE YOU INNOVATE BEFORE YOU..." [level=1] [ref=e84]:
+              - generic [ref=e85]: BEFORE YOU INNOVATE
+              - generic [ref=e86]:
+                - generic [ref=e87]: BEFORE YOU...
+                - generic [ref=e88]: AUTOMATE EVERYTHING
+            - generic [ref=e89]:
+              - img "BMC FIRST logo" [ref=e91]
+              - link "Contact us" [ref=e93] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e94]: Contact us
+          - button "pause animation" [ref=e96] [cursor=pointer]
+        - generic [ref=e99]:
+          - paragraph [ref=e100]: Highlights
+          - paragraph [ref=e101]: Unlock the future of automation with new insights on business-driven strategies for 2026 from BMC CTO's Ram Chakravarti.
+          - link "Read the blog" [ref=e102] [cursor=pointer]:
+            - /url: https://www.bmc.com/blogs/enabling-business-driven-automation/
+            - generic [ref=e103]: Read the blog
+      - generic [ref=e107]:
+        - heading "How we can help" [level=2] [ref=e110]
+        - generic [ref=e112]:
+          - link "Workflow Orchestration Explore Control-M link arrow" [ref=e113] [cursor=pointer]:
+            - /url: https://www.bmc.com/it-solutions/control-m.html
+            - heading "Workflow Orchestration" [level=3] [ref=e115]
+            - generic [ref=e116]:
+              - text: Explore Control-M
+              - img "link arrow" [ref=e118]
+          - link "Mainframe Transformation Explore BMC AMI link arrow" [ref=e119] [cursor=pointer]:
+            - /url: https://www.bmc.com/it-solutions/bmc-ami-automated-mainframe-intelligence.html
+            - heading "Mainframe Transformation" [level=3] [ref=e121]
+            - generic [ref=e122]:
+              - text: Explore BMC AMI
+              - img "link arrow" [ref=e124]
+      - generic [ref=e125]:
+        - generic [ref=e126]:
+          - generic [ref=e127]:
+            - paragraph [ref=e128]: TRUSTED PARTNER
+            - heading "The AI and automation engine for ~80% of the Forbes Global 100" [level=2] [ref=e129]
+          - region "Customer Logos Carousel" [ref=e130]:
+            - list [ref=e132]:
+              - generic [ref=e133]:
+                - listitem [ref=e134] [cursor=pointer]:
+                  - img "Carrefour Logo"
+                - listitem [ref=e135] [cursor=pointer]:
+                  - img "Domino's Pizza Logo"
+                - listitem [ref=e136] [cursor=pointer]:
+                  - img "ING Bank Logo"
+                - listitem [ref=e137] [cursor=pointer]:
+                  - img "Raymond james Logo"
+                - listitem [ref=e138] [cursor=pointer]:
+                  - img "Carrefour Logo"
+                - listitem [ref=e139] [cursor=pointer]:
+                  - img "Domino's Pizza Logo"
+                - listitem [ref=e140] [cursor=pointer]:
+                  - img "ING Bank Logo"
+                - listitem [ref=e141] [cursor=pointer]:
+                  - img "Raymond james Logo"
+                - listitem [ref=e142] [cursor=pointer]:
+                  - img "Carrefour Logo"
+                - listitem [ref=e143] [cursor=pointer]:
+                  - img "Domino's Pizza Logo"
+                - listitem [ref=e144] [cursor=pointer]:
+                  - img "ING Bank Logo"
+                - listitem [ref=e145] [cursor=pointer]:
+                  - img "Raymond james Logo"
+            - link "Explore customer stories" [ref=e146] [cursor=pointer]:
+              - /url: https://www.bmc.com/customers/customer-stories.html#&sortCriteria=recommended&category=rc
+              - text: Explore customer stories
+          - button "Pause background video" [ref=e148] [cursor=pointer]
+        - generic [ref=e153]:
+          - generic [ref=e154]:
+            - paragraph [ref=e156]: Gartner Report
+            - heading "BMC is named a Leader in the 2025 Gartner® Magic QuadrantTM for Service Orchestration and Automation Platforms" [level=3] [ref=e158]:
+              - text: BMC is named a Leader in the 2025 Gartner
+              - superscript [ref=e159]: ®
+              - text: Magic Quadrant
+              - superscript [ref=e160]: TM
+              - text: for Service Orchestration and Automation Platforms
+            - link "Get the report" [ref=e163] [cursor=pointer]:
+              - /url: https://www.bmc.com/forms/gartner-magic-quadrant-service-orchestration-automation-platforms.html
+              - generic [ref=e164]: Get the report
+          - img "BMC a Leader in 2025 Gartner® Magic Quadrant™ for Service Orchestration and Automation Platforms." [ref=e166]
+        - generic [ref=e168]:
+          - heading "The latest from BMC" [level=2] [ref=e170]
+          - generic [ref=e172]:
+            - generic [ref=e173]:
+              - link "AI Award 2025" [ref=e175] [cursor=pointer]:
+                - /url: https://www.bmc.com/it-solutions/mainframe-ai.html
+                - img "AI Award 2025" [ref=e176]
+              - generic [ref=e177]:
+                - paragraph [ref=e178]: Award Spotlight
+                - heading "BMC AMI Assistant wins 2025 AI Breakthrough award" [level=3] [ref=e179]:
+                  - link "BMC AMI Assistant wins 2025 AI Breakthrough award" [ref=e180] [cursor=pointer]:
+                    - /url: https://www.bmc.com/it-solutions/mainframe-ai.html
+                - paragraph [ref=e181]: BMC AMI Assistant was recognized for its built-in conversational AI, helping mainframe teams troubleshoot, explain code, and move faster with generative AI and plain-language guidance.
+              - link "Learn more" [ref=e183] [cursor=pointer]:
+                - /url: https://www.bmc.com/it-solutions/mainframe-ai.html
+                - text: Learn more
+            - generic [ref=e185]:
+              - link "Discover What's New in the BMC AMI Portfolio" [ref=e187] [cursor=pointer]:
+                - /url: https://www.bmc.com/it-solutions/bmc-ami-latest-release.html
+                - img "Discover What's New in the BMC AMI Portfolio" [ref=e188]
+              - generic [ref=e189]:
+                - paragraph [ref=e190]: Product Release
+                - heading "What's New in the BMC AMI Portfolio" [level=3] [ref=e191]:
+                  - link "What's New in the BMC AMI Portfolio" [ref=e192] [cursor=pointer]:
+                    - /url: https://www.bmc.com/it-solutions/bmc-ami-latest-release.html
+                - paragraph [ref=e193]: Transform your mainframe with purpose‑built AI, deeper application visibility, and modern security practices—embedded directly into daily workflows.
+              - link "Learn more" [ref=e195] [cursor=pointer]:
+                - /url: https://www.bmc.com/it-solutions/bmc-ami-latest-release.html
+                - text: Learn more
+            - generic [ref=e197]:
+              - 'link "First Citizens Bank: Scaling seamlessly with Control-M" [ref=e199] [cursor=pointer]':
+                - /url: https://events.bmc.com/driving-growth-with-automation#register
+                - 'img "First Citizens Bank: Scaling seamlessly with Control-M" [ref=e200]'
+              - generic [ref=e201]:
+                - paragraph [ref=e202]: Customer Success Webinar
+                - 'heading "First Citizens Bank: Scaling seamlessly with Control-M" [level=3] [ref=e203]':
+                  - 'link "First Citizens Bank: Scaling seamlessly with Control-M" [ref=e204] [cursor=pointer]':
+                    - /url: https://events.bmc.com/driving-growth-with-automation#register
+                - paragraph [ref=e205]: Watch our webinar and learn how First Citizens Bank scaled rapidly to support its expansion with Control-M’s application workflow orchestration.
+              - link "Learn more" [ref=e207] [cursor=pointer]:
+                - /url: https://events.bmc.com/driving-growth-with-automation#register
+                - text: Learn more
+    - contentinfo "Footer" [ref=e213]:
+      - heading "Footer" [level=2] [ref=e214]
+      - generic [ref=e215]:
+        - generic [ref=e216]:
+          - generic [ref=e217]:
+            - heading "Company" [level=3] [ref=e218]
+            - list [ref=e220]:
+              - listitem [ref=e221]:
+                - link "About BMC" [ref=e222] [cursor=pointer]:
+                  - /url: /corporate/about-bmc-software.html
+              - listitem [ref=e223]:
+                - link "Events" [ref=e224] [cursor=pointer]:
+                  - /url: /events.html
+              - listitem [ref=e225]:
+                - link "Webinars" [ref=e226] [cursor=pointer]:
+                  - /url: /webinars.html
+              - listitem [ref=e227]:
+                - link "Feedback" [ref=e228] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e229]:
+                - link "Careers" [ref=e230] [cursor=pointer]:
+                  - /url: /careers/careers.html
+              - listitem [ref=e231]:
+                - link "Global Contacts" [ref=e232] [cursor=pointer]:
+                  - /url: /contacts-locations/worldwide.html
+              - listitem [ref=e233]:
+                - link "Sitemap" [ref=e234] [cursor=pointer]:
+                  - /url: /sitemap.html
+              - listitem [ref=e235]:
+                - link "Newsroom" [ref=e236] [cursor=pointer]:
+                  - /url: /newsroom/newsroom.html
+          - generic [ref=e237]:
+            - heading "Support" [level=3] [ref=e238]
+            - list [ref=e240]:
+              - listitem [ref=e241]:
+                - link "Support Central" [ref=e242] [cursor=pointer]:
+                  - /url: /support/support-central.html
+              - listitem [ref=e243]:
+                - link "Knowledge Base" [ref=e244] [cursor=pointer]:
+                  - /url: /support/resources/support-search.html
+              - listitem [ref=e245]:
+                - link "Vulnerability Disclosure" [ref=e246] [cursor=pointer]:
+                  - /url: /corporate/trust-center/vulnerability-disclosure.html
+              - listitem [ref=e247]:
+                - link "Documentation" [ref=e248] [cursor=pointer]:
+                  - /url: https://docs.bmc.com/docs/dashboard.action
+              - listitem [ref=e249]:
+                - link "Downloads" [ref=e250] [cursor=pointer]:
+                  - /url: /available/epd.html
+              - listitem [ref=e251]:
+                - link "Resources" [ref=e252] [cursor=pointer]:
+                  - /url: /resource-center.html
+          - generic [ref=e253]:
+            - heading "Social" [level=3] [ref=e254]
+            - list [ref=e256]:
+              - listitem [ref=e257]:
+                - link "Community" [ref=e258] [cursor=pointer]:
+                  - /url: https://community.bmc.com/
+                  - text: Community
+              - listitem [ref=e260]:
+                - link "LinkedIn" [ref=e261] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/1597
+                  - text: LinkedIn
+              - listitem [ref=e263]:
+                - link "Facebook" [ref=e264] [cursor=pointer]:
+                  - /url: https://www.facebook.com/bmcsoftware
+                  - text: Facebook
+              - listitem [ref=e266]:
+                - link "YouTube" [ref=e267] [cursor=pointer]:
+                  - /url: https://www.youtube.com/user/BMCSoftwareBMCtv
+                  - text: YouTube
+              - listitem [ref=e269]:
+                - link "BMC Blogs" [ref=e270] [cursor=pointer]:
+                  - /url: /blogs
+                  - text: BMC Blogs
+              - listitem [ref=e272]:
+                - link "X" [ref=e273] [cursor=pointer]:
+                  - /url: https://twitter.com/bmcsoftware/
+                  - text: X
+              - listitem [ref=e275]:
+                - link "Instagram" [ref=e276] [cursor=pointer]:
+                  - /url: https://www.instagram.com/bmcsoftware/
+                  - text: Instagram
+          - generic [ref=e278]:
+            - generic [ref=e279]:
+              - text: Search BMC
+              - generic [ref=e280]:
+                - textbox "Search" [ref=e281]
+                - button "Search" [ref=e282] [cursor=pointer]:
+                  - img "Search Icon" [ref=e284]
+            - generic [ref=e286] [cursor=pointer]:
+              - img [ref=e288]
+              - text: English
+        - generic [ref=e294]:
+          - link "BMC" [ref=e296] [cursor=pointer]:
+            - /url: /
+            - img "BMC" [ref=e297]
+          - generic [ref=e298]:
+            - list [ref=e299]:
+              - listitem [ref=e300]:
+                - link "Contact" [ref=e301] [cursor=pointer]:
+                  - /url: /contacts-locations/worldwide.html
+              - listitem [ref=e302]:
+                - link "Free Trials" [ref=e303] [cursor=pointer]:
+                  - /url: /product-trials-demos.html
+              - listitem [ref=e304]:
+                - link "Legal" [ref=e305] [cursor=pointer]:
+                  - /url: /legal.html
+              - listitem [ref=e306]:
+                - link "Privacy Policy" [ref=e307] [cursor=pointer]:
+                  - /url: /legal/privacy-policy.html
+              - listitem [ref=e308]:
+                - link "Email Opt-Out" [ref=e309] [cursor=pointer]:
+                  - /url: https://privacyportal-de.onetrust.com/hosted-webform/consent/fcf35cdc-c407-4f4e-b6a7-656d985123e6/a2c12bbd-751b-444d-9166-f84d7eb09dc8
+              - listitem [ref=e310]:
+                - link "Trust Center" [ref=e311] [cursor=pointer]:
+                  - /url: /corporate/trust-center/trust-center.html
+              - listitem [ref=e312]:
+                - link "Accessibility Tools" [ref=e314] [cursor=pointer]:
+                  - /url: https://www.bmc.com/
+              - listitem [ref=e315]:
+                - complementary "Open Cookie Preferences Modal" [ref=e316]:
+                  - link "Cookie Preferences, opens a dedicated popup modal window" [ref=e317] [cursor=pointer]: Cookie Consent
+            - paragraph [ref=e318]:
+              - text: © Copyright 2005-2026 BMC Software, Inc. Use of this site signifies your acceptance of BMC’s
+              - link "Terms of Use" [ref=e319] [cursor=pointer]:
+                - /url: /legal/terms-of-use.html
+              - text: . BMC, the BMC logo, and other BMC marks are assets of BMC Software, Inc. These trademarks are
+              - link "registered" [ref=e320] [cursor=pointer]:
+                - /url: /legal/bmc-us-registered-trademarks.html
+              - text: and
+              - link "may be registered" [ref=e321] [cursor=pointer]:
+                - /url: /available/supported-product-az-list.html
+              - text: in the U.S. and in other countries.

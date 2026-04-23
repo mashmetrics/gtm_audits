@@ -1,0 +1,507 @@
+- generic [active] [ref=e1]:
+  - link [ref=e2] [cursor=pointer]:
+    - /url: "#"
+    - text: ___
+  - generic [ref=e5]:
+    - generic [ref=e8]:
+      - button "Toggle navigation drawer" [ref=e9] [cursor=pointer]:
+        - img [ref=e10]
+      - link "Go to realtor.com home page" [ref=e12] [cursor=pointer]:
+        - /url: /
+        - img "realtor.com" [ref=e13]
+      - region "Drawer":
+        - generic:
+          - region "Drawer overlay. Click to close drawer"
+      - button "Sign up, opens a dialog" [ref=e20] [cursor=pointer]:
+        - img "User avatar" [ref=e22]
+    - main [ref=e24]:
+      - generic [ref=e31]:
+        - heading "#1 real estate site REALTOR® agents recommend*" [level=1] [ref=e32]:
+          - generic [ref=e33]:
+            - text: "#1 real estate site"
+            - text: REALTOR® agents recommend
+            - superscript [ref=e34]: "*"
+        - generic [ref=e35]:
+          - navigation "pages" [ref=e36]:
+            - link "Buy" [ref=e37] [cursor=pointer]:
+              - /url: /realestateforsale
+            - link "Rent" [ref=e38] [cursor=pointer]:
+              - /url: /rentals
+            - link "Sell" [ref=e39] [cursor=pointer]:
+              - /url: /sell
+            - link "Pre-approval" [ref=e40] [cursor=pointer]:
+              - /url: /mortgage/
+            - link "Just sold" [ref=e41] [cursor=pointer]:
+              - /url: /soldhomes
+            - link "Home value" [ref=e42] [cursor=pointer]:
+              - /url: /myhome/
+          - generic [ref=e47]:
+            - combobox "Search by location, price, rooms, and more" [ref=e48]
+            - generic: Describe the home you want to live in...
+            - button "Search" [ref=e49] [cursor=pointer]:
+              - generic [ref=e50]: Search
+              - img [ref=e52]
+      - generic [ref=e56]:
+        - heading "Browse homes in San Francisco, CA" [level=2] [ref=e57]
+        - generic [ref=e58]:
+          - link "Loading... New listings 402" [ref=e59] [cursor=pointer]:
+            - /url: /realestateandhomes-search/San-Francisco_CA/show-newest-listings/sby-6
+            - generic [ref=e62]:
+              - generic [ref=e68]: Loading...
+              - generic:
+                - generic:
+                  - generic:
+                    - heading "New listings" [level=3]
+                  - generic:
+                    - generic:
+                      - generic: "402"
+          - link "Loading... Price reduced 133" [ref=e69] [cursor=pointer]:
+            - /url: /realestateandhomes-search/San-Francisco_CA/show-price-reduced/sby-6
+            - generic [ref=e72]:
+              - generic [ref=e78]: Loading...
+              - generic:
+                - generic:
+                  - generic:
+                    - heading "Price reduced" [level=3]
+                  - generic:
+                    - generic:
+                      - generic: "133"
+          - link "Loading... Open houses 322" [ref=e79] [cursor=pointer]:
+            - /url: /realestateandhomes-search/San-Francisco_CA/show-open-house/sby-5
+            - generic [ref=e82]:
+              - generic [ref=e88]: Loading...
+              - generic:
+                - generic:
+                  - generic:
+                    - heading "Open houses" [level=3]
+                  - generic:
+                    - generic:
+                      - generic: "322"
+          - link "Loading... Recently sold 3,065" [ref=e89] [cursor=pointer]:
+            - /url: /realestateandhomes-search/San-Francisco_CA/show-recently-sold
+            - generic [ref=e92]:
+              - generic [ref=e98]: Loading...
+              - generic:
+                - generic:
+                  - generic:
+                    - heading "Recently sold" [level=3]
+                  - generic:
+                    - generic:
+                      - generic: 3,065
+          - link "Loading... New construction 102" [ref=e99] [cursor=pointer]:
+            - /url: /realestateandhomes-search/San-Francisco_CA/shw-nc/sby-8
+            - generic [ref=e102]:
+              - generic [ref=e108]: Loading...
+              - generic:
+                - generic:
+                  - generic:
+                    - heading "New construction" [level=3]
+                  - generic:
+                    - generic:
+                      - generic: "102"
+          - link "Loading... New home communities 1" [ref=e109] [cursor=pointer]:
+            - /url: /newhomecommunities/San-Francisco_CA/
+            - generic [ref=e112]:
+              - generic [ref=e118]: Loading...
+              - generic:
+                - generic:
+                  - generic:
+                    - heading "New home communities" [level=3]
+                  - generic:
+                    - generic:
+                      - generic: "1"
+          - link "Loading... Land 70" [ref=e119] [cursor=pointer]:
+            - /url: /realestateandhomes-search/San-Francisco_CA/type-land/sby-6
+            - generic [ref=e122]:
+              - generic [ref=e128]: Loading...
+              - generic:
+                - generic:
+                  - generic:
+                    - heading "Land" [level=3]
+                  - generic:
+                    - generic:
+                      - generic: "70"
+          - link "Market Clock" [ref=e129] [cursor=pointer]:
+            - /url: https://www.realtor.com/marketclock?iid=imc26_mc_house-ad_HPTile
+            - img "Market Clock" [ref=e132]
+      - generic [ref=e134]:
+        - generic [ref=e135]:
+          - generic [ref=e136]:
+            - generic [ref=e137]: RealChoice™ Selling
+            - heading "Looking to sell? Find a trusted expert." [level=2] [ref=e138]
+          - generic [ref=e139]:
+            - generic [ref=e140]:
+              - text: We matched you with six agents in
+              - generic [ref=e141]:
+                - img [ref=e142]
+                - text: San Francisco, undefined
+            - paragraph [ref=e145]: Enter your address to review and compare agents.
+        - generic [ref=e146]:
+          - generic [ref=e148]:
+            - img "User Avatar" [ref=e150]:
+              - img "User Avatar" [ref=e151]
+            - generic [ref=e152]:
+              - heading "Gregg Klar" [level=2] [ref=e153]
+              - generic [ref=e154]: Gregg's Team,Keller Williams
+              - generic [ref=e155]: "License # 472276"
+            - generic [ref=e156]:
+              - generic [ref=e157]:
+                - paragraph [ref=e158]: 27 years
+                - generic [ref=e159]: Experience
+              - generic [ref=e160]:
+                - paragraph [ref=e161]: 78 sales
+                - generic [ref=e162]: In past year
+          - generic [ref=e164]:
+            - generic [ref=e166]:
+              - img "User Avatar" [ref=e168]:
+                - img "User Avatar" [ref=e169]
+              - generic [ref=e170]:
+                - heading "Chella Doty" [level=2] [ref=e171]
+                - generic [ref=e172]: EXP Realty, LLC
+                - generic [ref=e173]: "License # 783809"
+              - generic [ref=e174]:
+                - generic [ref=e175]:
+                  - paragraph [ref=e176]: 4 years
+                  - generic [ref=e177]: Experience
+                - generic [ref=e178]:
+                  - paragraph [ref=e179]: 15 sales
+                  - generic [ref=e180]: In past year
+            - generic [ref=e181]:
+              - heading "+5" [level=2] [ref=e182]
+              - paragraph [ref=e183]: more agents
+        - button "Compare agents" [ref=e185] [cursor=pointer]:
+          - generic [ref=e186]: Compare agents
+          - img [ref=e188]
+      - generic [ref=e193]:
+        - generic [ref=e199]:
+          - heading "Unique Homes" [level=2] [ref=e200]
+          - heading "'Tree House' Cottage Perched Atop One of San Francisco's 'Secret Staircases' Hits the Market for Under $900K" [level=2] [ref=e201]
+          - link "Open More Trends" [ref=e202] [cursor=pointer]:
+            - /url: https://www.realtor.com/news/unique-homes/san-francisco-cottage-secret-staircase-bargain-price/
+            - text: Read Article
+        - generic [ref=e206]:
+          - link "See article for Growing Number of Homeowners Are Sacrificing Sub-5% Mortgage Rates To Break Free From 'Lock-In' Effect—and Reclaim Their Sanity" [ref=e208] [cursor=pointer]:
+            - /url: https://www.realtor.com/news/trends/sellers-trading-sub-5-mortgage-rates-coldwell-banker-report/
+            - generic [ref=e210]:
+              - generic [ref=e216]: Loading...
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic: Trends
+            - paragraph [ref=e218]: Growing Number of Homeowners Are Sacrificing Sub-5% Mortgage Rates To Break Free From 'Lock-In' Effect—and Reclaim Their Sanity
+          - link "See article for British Tech Mogul Revealed as Buyer of 'World's Most Expensive Home' After Splashing Out $358 Million on London Mansion" [ref=e220] [cursor=pointer]:
+            - /url: https://www.realtor.com/news/world/worlds-most-expensive-home-london-buyer-price-suneil-setiya/
+            - generic [ref=e222]:
+              - generic [ref=e228]: Loading...
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic: World
+            - paragraph [ref=e230]: British Tech Mogul Revealed as Buyer of 'World's Most Expensive Home' After Splashing Out $358 Million on London Mansion
+          - link "See article for World Cup Host Cities See Vacation Rental Bookings Surge up to 58% During Tournament" [ref=e232] [cursor=pointer]:
+            - /url: https://www.realtor.com/news/trends/world-cup-airbnb-rental-bookings-airdna-report/
+            - generic [ref=e234]:
+              - generic [ref=e240]: Loading...
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic: Trends
+            - paragraph [ref=e242]: World Cup Host Cities See Vacation Rental Bookings Surge up to 58% During Tournament
+          - link "See article for Seattle Co-Housing Firm Offers Homeownership at Bargain Prices—With One Small Twist" [ref=e244] [cursor=pointer]:
+            - /url: https://www.realtor.com/news/trends/respace-seattle-co-housing-fractional-homeownership/
+            - generic [ref=e246]:
+              - generic [ref=e252]: Loading...
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic: Trends
+            - paragraph [ref=e254]: Seattle Co-Housing Firm Offers Homeownership at Bargain Prices—With One Small Twist
+      - generic [ref=e260]:
+        - generic [ref=e261]:
+          - heading "Need a home loan? Get pre-approved" [level=3] [ref=e262]
+          - paragraph [ref=e263]: Find a lender who can offer competitive mortgage rates and help you with pre-approval.
+          - link "Get pre-approved now" [ref=e264] [cursor=pointer]:
+            - /url: /mortgage/home-loan/?src=web_hp_mrtgSection_integrated
+        - button "Advertising disclosure" [ref=e266] [cursor=pointer]:
+          - paragraph [ref=e267]: Advertising disclosure
+      - generic [ref=e270]:
+        - generic [ref=e278]: Loading...
+        - generic [ref=e280]:
+          - heading "Get Local Info" [level=3] [ref=e281]
+          - paragraph [ref=e282]: Does it have pet-friendly rentals? How are the schools? Get important local information on the area you're most interested in.
+          - search [ref=e285]:
+            - form "local info" [ref=e286]:
+              - generic [ref=e287]:
+                - combobox "Search local info by Address, city, zip or neighborhood" [ref=e290]
+                - button "Search" [ref=e291] [cursor=pointer]:
+                  - img [ref=e293]
+      - generic [ref=e296]:
+        - heading "NAR links" [level=2] [ref=e297]
+        - generic [ref=e298]:
+          - generic [ref=e299]:
+            - link "National Association of Realtors" [ref=e300] [cursor=pointer]:
+              - /url: https://www.nar.realtor/?cid=dis-rdotcomlogo
+              - img "National Association of Realtors" [ref=e302]
+            - paragraph [ref=e303]:
+              - text: Find out how the NAR works for consumers and REALTORS
+              - superscript [ref=e304]: ®
+          - generic [ref=e305]:
+            - heading "For Homeowners" [level=3] [ref=e306]
+            - list [ref=e307]:
+              - listitem [ref=e308]:
+                - link "Look for the R" [ref=e309] [cursor=pointer]:
+                  - /url: https://www.nar.realtor/thats-who-we-r
+              - listitem [ref=e310]:
+                - link "Real Estate Today" [ref=e311] [cursor=pointer]:
+                  - /url: https://www.nar.realtor/real-estate-today
+              - listitem [ref=e312]:
+                - link "Reasons to work with a REALTOR®" [ref=e313] [cursor=pointer]:
+                  - /url: https://magazine.realtor/sales-and-marketing/handouts-for-customers/for-buyers/7-reasons-to-work-with-a-realtor
+                  - text: Reasons to work with a REALTOR
+                  - superscript [ref=e314]: ®
+          - generic [ref=e315]:
+            - heading "For REALTORS®" [level=3] [ref=e316]:
+              - text: For REALTORS
+              - superscript [ref=e317]: ®
+            - list [ref=e318]:
+              - listitem [ref=e319]:
+                - link "2027 Committee Applications are Now Open" [ref=e320] [cursor=pointer]:
+                  - /url: https://www.nar.realtor/national-leadership/committee-members-liaisons?utm_content=footer&cid=web_irl_26_committees-4&utm_campaign=irl_26_committees-realtor.com&audience=all&utm_medium=web&utm_source=owned
+              - listitem [ref=e321]:
+                - link "Elevate your brand and attract leads with a .RealEstate website! Start free today." [ref=e322] [cursor=pointer]:
+                  - /url: https://www.get.realestate/?utm_content=footer&cid=web_tld_26_rcom-3&utm_campaign=tld_26_rcom-April%20Footer&audience=all&utm_medium=web&utm_source=external
+              - listitem [ref=e323]:
+                - 'link "Fair Housing Month: Learn. Lead. Act." [ref=e324] [cursor=pointer]':
+                  - /url: https://www.nar.realtor/fair-housing/fair-housing-month?utm_content=hyper_FHM&cid=web_adv_26_fair-h-month-2&utm_campaign=adv_26_fair-h-month-realtordotcom&audience=members&utm_medium=web&utm_source=external
+              - listitem [ref=e325]:
+                - 'link "Register for REALTORS® Legislative Meetings: June 13-18" [ref=e326] [cursor=pointer]':
+                  - /url: https://legislative.realtor/?utm_content=april-reg-link&cid=dis_evt_26_rlm-1&utm_campaign=evt_26_rlm-realtordotcom-footer&audience=members&utm_medium=display&utm_source=linkedin
+          - generic [ref=e327]:
+            - heading "Learn About N.A.R" [level=3] [ref=e328]
+            - list [ref=e329]:
+              - listitem [ref=e330]:
+                - link "About NAR" [ref=e331] [cursor=pointer]:
+                  - /url: https://www.nar.realtor/about-nar
+              - listitem [ref=e332]:
+                - link "Agent vs. REALTOR®" [ref=e333] [cursor=pointer]:
+                  - /url: https://www.nar.realtor/realtororg.nsf/pages/whoisarealtor
+                  - text: Agent vs. REALTOR
+                  - superscript [ref=e334]: ®
+              - listitem [ref=e335]:
+                - link "Find an Appraiser" [ref=e336] [cursor=pointer]:
+                  - /url: https://www.nar.realtor/rofindrealtor.nsf/pages/fs_appraisalspec?opendocument
+              - listitem [ref=e337]:
+                - link "Commercial Services" [ref=e338] [cursor=pointer]:
+                  - /url: https://www.nar.realtor/commercial/commercial-services
+              - listitem [ref=e339]:
+                - link "NAR Global Alliances" [ref=e340] [cursor=pointer]:
+                  - /url: https://www.nar.realtor/global
+      - generic [ref=e343]:
+        - generic [ref=e344]:
+          - heading "Popular real estate markets" [level=3] [ref=e345]
+          - list [ref=e346]:
+            - listitem [ref=e347]:
+              - link "Wichita, KS real estate" [ref=e348] [cursor=pointer]:
+                - /url: /realestateandhomes-search/Wichita_KS
+          - button "See more Popular real estate markets" [ref=e349] [cursor=pointer]:
+            - generic [ref=e350]: See more
+            - img [ref=e352]
+        - generic [ref=e354]:
+          - heading "Popular apartment cities" [level=3] [ref=e355]
+          - list [ref=e356]:
+            - listitem [ref=e357]:
+              - link "Apartments for rent in Manhattan, NY" [ref=e358] [cursor=pointer]:
+                - /url: /apartments/Manhattan_NY/type-apartments
+          - button "See more Popular apartment cities" [ref=e359] [cursor=pointer]:
+            - generic [ref=e360]: See more
+            - img [ref=e362]
+        - generic [ref=e364]:
+          - heading "Popular resources" [level=3] [ref=e365]
+          - list [ref=e366]:
+            - listitem [ref=e367]:
+              - link "Homes for sale near me" [ref=e368] [cursor=pointer]:
+                - /url: /realestateandhomes-search/near-me
+          - button "See more Popular resources" [ref=e369] [cursor=pointer]:
+            - generic [ref=e370]: See more
+            - img [ref=e372]
+        - generic [ref=e374]:
+          - heading "New listings by state" [level=3] [ref=e375]
+          - list [ref=e376]:
+            - listitem [ref=e377]:
+              - link "Alabama new listings" [ref=e378] [cursor=pointer]:
+                - /url: /realestateandhomes-search/Alabama/show-newest-listings
+          - button "See more New listings by state" [ref=e379] [cursor=pointer]:
+            - generic [ref=e380]: See more
+            - img [ref=e382]
+      - region "Advertisement" [ref=e385]:
+        - iframe [ref=e387]:
+          - link [ref=f205e2] [cursor=pointer]:
+            - /url: https://googleads.g.doubleclick.net/pcs/click?xai=AKAOjssRJ_U4nnxV-S7gOodACSGmjabHwgCO3gWC3nDw1A33RAJ9Ffejr4Q9aKRNzyDRqe0d6z7UWcfEpH1yx8P-djnsf_axpKyYWZtX31I55V8bnlpSJBIjafpICiA5IjSJclIxQKx1XKre5-cPun060K4snErgql0NSA70XLAiG4_wwGlYsiLQklHm_Fm2g8PisFoSpO3eN4GTE9d4zCE6AGfzKPF9w75nUCoDgcrwfxBJDMlsUuzughgY2P1kurccZLk86_1knf2PWR-OQ9guJlsfCgtgBYr2AW3nm7eCDryiVkGDZqIue2l2_t0jycJn8pSgHmFzjewBy84k5r4ZyAv-zIqBXPzG7rBu40gZS0O5BaTVarUd8d6RHuabLYAjzYpFkrme264ARGVg939XJEGWSG0K&sai=AMfl-YTfBrhLQAU6tYFlxw3cphITSk6CeBMCt90hR3bfaYTYMvvmDvbAzagLESb6Zimmm5-IY2E7zj-N7jyfO5559-DxwGNj2ihbdQ0tDIVPgWdsYVcUr1c53Tag7A55jdQwNR0d5t459wRKvN690KLfr-Ozt3w0ZqRvNYNlciUOZOuNuOkPcBDKxLRlwIXBwvApX-Y-D22RLlRj5nHvCZ3sZlSx6ZoU3L3dYoLIss4GCc-SHbFM30NRGnW2amGXG2M2euyEfbFH5mbxeSM5KLBUQ3WhHE0Xo_qicVFs0YnvvaMxCqWPcx8ZaHrtXM4Atqq_5Uq1IIaqangYp6IicOBzIvJJgTG36vPwDA&sig=Cg0ArKJSzFQf-T0umfAk&fbs_aeid=%5Bgw_fbsaeid%5D&adurl=https://www.realtor.com/research/best-time-to-sell-2026/%3Fiid%3Dimc26_btts_house-ad_728x90A&nm=1
+    - contentinfo [ref=e388]:
+      - generic [ref=e389]:
+        - list [ref=e390]:
+          - listitem [ref=e391]:
+            - link "Like us on Facebook" [ref=e392] [cursor=pointer]:
+              - /url: https://www.facebook.com/realtor.com
+              - img [ref=e393]
+          - listitem [ref=e395]:
+            - link "Follow us on Twitter" [ref=e396] [cursor=pointer]:
+              - /url: https://twitter.com/REALTORdotcom
+              - img [ref=e397]
+          - listitem [ref=e399]:
+            - link "Connect on Linked In" [ref=e400] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/realtor-com/
+              - img [ref=e401]
+          - listitem [ref=e403]:
+            - link "Follow us on Instagram" [ref=e404] [cursor=pointer]:
+              - /url: https://www.instagram.com/realtordotcom/?hl=en
+              - img [ref=e405]
+          - listitem [ref=e407]:
+            - link "Find us on Pinterest" [ref=e408] [cursor=pointer]:
+              - /url: https://www.pinterest.com/realtordotcom/
+              - img [ref=e409]
+          - listitem [ref=e411]:
+            - link "Follow our You Tube Channel" [ref=e412] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/RealtorDotCom
+              - img [ref=e413]
+        - list [ref=e415]:
+          - listitem [ref=e416]:
+            - link "Realtors Relief Foundation" [ref=e417] [cursor=pointer]:
+              - /url: https://rrf.realtor/
+          - listitem [ref=e418]:
+            - link "Get your realtor domain" [ref=e419] [cursor=pointer]:
+              - /url: https://www.get.realtor/?cid=dis_TLD0427
+      - generic [ref=e420]:
+        - list [ref=e421]:
+          - listitem [ref=e422]:
+            - link "About us" [ref=e423] [cursor=pointer]:
+              - /url: https://www.realtor.com/about/
+          - listitem [ref=e424]:
+            - link "Careers" [ref=e425] [cursor=pointer]:
+              - /url: https://careers.realtor.com/
+          - listitem [ref=e426]:
+            - link "Accessibility" [ref=e427] [cursor=pointer]:
+              - /url: https://www.realtor.com/accessibility
+          - listitem [ref=e428]:
+            - button "Feedback" [ref=e429] [cursor=pointer]
+          - listitem [ref=e430]:
+            - link "Media room" [ref=e431] [cursor=pointer]:
+              - /url: https://news.move.com/
+          - listitem [ref=e432]:
+            - link "Ad Choices" [ref=e433] [cursor=pointer]:
+              - /url: https://www.realtor.com/privacy-policy/#your-choices-and-rights
+          - listitem [ref=e434]:
+            - link "Advertise with us" [ref=e435] [cursor=pointer]:
+              - /url: https://www.realtor.com/mediasolutions/
+          - listitem [ref=e436]:
+            - link "Agent support" [ref=e437] [cursor=pointer]:
+              - /url: https://support.realtor.com/s/#iid=rdc_hdr_realtors_support
+          - listitem [ref=e438]:
+            - link "Privacy" [ref=e439] [cursor=pointer]:
+              - /url: https://www.realtor.com/privacy-policy/
+          - listitem [ref=e440]:
+            - link "Terms" [ref=e441] [cursor=pointer]:
+              - /url: https://www.realtor.com/terms-of-service/
+          - listitem [ref=e442]:
+            - link "Home Made" [ref=e443] [cursor=pointer]:
+              - /url: https://www.realtor.com/homemade/
+          - listitem [ref=e444]:
+            - link "Tech Blog" [ref=e445] [cursor=pointer]:
+              - /url: https://techblog.realtor.com/
+          - listitem [ref=e446]:
+            - link "Agent Blog" [ref=e447] [cursor=pointer]:
+              - /url: https://www.realtor.com/marketing/resources/
+          - listitem [ref=e448]:
+            - link "Sitemap" [ref=e449] [cursor=pointer]:
+              - /url: https://www.realtor.com/sitemap
+          - listitem [ref=e450]:
+            - link "Do Not Sell or Share My Personal Information" [ref=e451] [cursor=pointer]:
+              - /url: https://www.realtor.com/ccpa-landing?client=rdc&returl=https%3A%2F%2Fwww.realtor.com%2Fccpa-optout%3Fclient%3Drdc
+        - paragraph [ref=e452]: Get the app
+        - list [ref=e453]:
+          - listitem [ref=e454]:
+            - link "Apple app store download badge" [ref=e455] [cursor=pointer]:
+              - /url: https://apps.realtor.com/mUAZ/41b73882
+              - img "Apple app store download badge" [ref=e456]
+          - listitem [ref=e457]:
+            - link "Android app download badge" [ref=e458] [cursor=pointer]:
+              - /url: https://apps.realtor.com/mUAZ/41b73882
+              - img "Android app download badge" [ref=e459]
+        - paragraph [ref=e460]: Products
+        - list [ref=e461]:
+          - listitem [ref=e462]:
+            - link "Leads & Branding" [ref=e463] [cursor=pointer]:
+              - /url: https://www.realtor.com/marketing
+          - listitem [ref=e464]:
+            - link "ListHub" [ref=e465] [cursor=pointer]:
+              - /url: https://www.listhub.com/home.html
+          - listitem [ref=e466]:
+            - link "Moving.com" [ref=e467] [cursor=pointer]:
+              - /url: https://www.moving.com
+          - listitem [ref=e468]:
+            - link "International Properties" [ref=e469] [cursor=pointer]:
+              - /url: https://www.realtor.com/international/
+          - listitem [ref=e470]:
+            - link "Avail" [ref=e471] [cursor=pointer]:
+              - /url: https://www.avail.co/
+          - listitem [ref=e472]:
+            - link "UpNest" [ref=e473] [cursor=pointer]:
+              - /url: https://www.upnest.com/
+          - listitem [ref=e474]:
+            - link "Builder Solutions" [ref=e475] [cursor=pointer]:
+              - /url: https://succeed.realtor.com/new-homes
+        - paragraph [ref=e476]: News Corp
+        - list [ref=e477]:
+          - listitem [ref=e478]:
+            - link "Barrons" [ref=e479] [cursor=pointer]:
+              - /url: https://www.barrons.com
+          - listitem [ref=e480]:
+            - link "Financial News" [ref=e481] [cursor=pointer]:
+              - /url: https://www.fnlondon.com
+          - listitem [ref=e482]:
+            - link "Harper Collins" [ref=e483] [cursor=pointer]:
+              - /url: https://www.harpercollins.com/
+          - listitem [ref=e484]:
+            - link "Mansion Global" [ref=e485] [cursor=pointer]:
+              - /url: https://www.mansionglobal.com/
+          - listitem [ref=e486]:
+            - link "MarketWatch" [ref=e487] [cursor=pointer]:
+              - /url: https://www.marketwatch.com
+          - listitem [ref=e488]:
+            - link "New York Post" [ref=e489] [cursor=pointer]:
+              - /url: https://nypost.com/
+          - listitem [ref=e490]:
+            - link "REA Group" [ref=e491] [cursor=pointer]:
+              - /url: https://www.rea-group.com
+          - listitem [ref=e492]:
+            - link "Storyful" [ref=e493] [cursor=pointer]:
+              - /url: https://storyful.com/
+          - listitem [ref=e494]:
+            - link "Wall Street Journal" [ref=e495] [cursor=pointer]:
+              - /url: https://www.wsj.com
+          - listitem [ref=e496]:
+            - link "Housing.com" [ref=e497] [cursor=pointer]:
+              - /url: https://housing.com
+          - listitem [ref=e498]:
+            - link "News Corp Australia" [ref=e499] [cursor=pointer]:
+              - /url: https://www.newscorpaustralia.com/
+          - listitem [ref=e500]:
+            - link "News UK" [ref=e501] [cursor=pointer]:
+              - /url: https://www.news.co.uk/
+      - generic [ref=e503]: "Any mortgage lead generation activity in the state of Connecticut is performed by MSIM, LLC (NMLS #2121192), a subsidiary of Move, Inc."
+      - generic [ref=e505]: "*REALTORs are members of the National Association of REALTORS®. Based on a 2025 proprietary survey."
+      - generic [ref=e507]:
+        - text: © 1995-2026
+        - link "National Association of REALTORS ®" [ref=e508] [cursor=pointer]:
+          - /url: //www.nar.realtor/?cid=dis-rdotcomlogo
+          - text: National Association of REALTORS
+          - superscript: ®
+        - text: and
+        - link "Move, Inc." [ref=e509] [cursor=pointer]:
+          - /url: //www.move.com/
+        - text: All rights reserved.
+  - alert [ref=e510]

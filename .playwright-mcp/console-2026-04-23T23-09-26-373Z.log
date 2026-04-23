@@ -1,0 +1,18 @@
+[     145ms] [LOG] VWO consentState set to 1 @ https://www.bmc.com/:281
+[     173ms] [LOG] iframe not_found @ :26
+[     770ms] [LOG] [app] Bootstrapping i18n @ https://www.bmc.com/etc.clientlibs/bmc/clientlib/site.js?v=06201514042026:51
+[     770ms] [LOG] [i18n] <html lang> = en-US @ https://www.bmc.com/etc.clientlibs/bmc/clientlib/site.js?v=06201514042026:51
+[     952ms] [LOG] [i18n:dom] Translating DOM subtree: JSHandle@node @ https://www.bmc.com/etc.clientlibs/bmc/clientlib/site.js?v=06201514042026:51
+[     953ms] [LOG] [app] i18n ready @ https://www.bmc.com/etc.clientlibs/bmc/clientlib/site.js?v=06201514042026:51
+[     954ms] [LOG] Found form: JSHandle@node @ :28
+[     964ms] [LOG] NoFormSkip event fired @ https://www.bmc.com/etc.clientlibs/bmc/clientlib/site.js?v=06201514042026:476
+[     968ms] [WARNING] No matching form found (.stl-form form or form.profile-form). @ https://www.bmc.com/etc.clientlibs/bmc/clientlib/site.js?v=06201514042026:476
+[    1234ms] [LOG] Vimeo API is loaded. @ https://www.bmc.com/etc.clientlibs/bmc/clientlib/site.js?v=06201514042026:51
+[    1281ms] [LOG] Banner appeared ::  JSHandle@node @ https://www.bmc.com/etc.clientlibs/bmc/clientlib/site.js?v=06201514042026:476
+[    1326ms] [LOG] 1 @ https://assets.adobedtm.com/26bc0d698f39/acfed7179c9d/launch-20080aa1ed0e.min.js:6
+[    1326ms] [LOG] {nativeEvent: CustomEvent, element: body, target: body, detail: null, $type: core.custom-event} @ https://assets.adobedtm.com/26bc0d698f39/acfed7179c9d/launch-20080aa1ed0e.min.js:6
+[    1329ms] [WARNING] 🚀 Accessing event.type in Adobe Launch has been deprecated and will be removed soon. Please use event.$type instead. @ https://assets.adobedtm.com/26bc0d698f39/acfed7179c9d/launch-20080aa1ed0e.min.js:11
+[    1366ms] [LOG] CookieValue : true @ https://assets.adobedtm.com/26bc0d698f39/acfed7179c9d/launch-20080aa1ed0e.min.js:8
+[    2119ms] [LOG] TradeDesk script loaded @ :1
+[    2379ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://tg.a3.ag/js/container_2BWDrJ10.js:0
+[    2517ms] [ERROR] Failed to load resource: net::ERR_CERT_COMMON_NAME_INVALID @ https://tm.vendemore.com/cs/955da889-29be-4583-8211-481211831fc5/v2/cs.js?c=1776985768505:0

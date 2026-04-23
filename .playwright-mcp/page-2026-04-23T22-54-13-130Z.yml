@@ -1,0 +1,12 @@
+- generic [active] [ref=e1]:
+  - paragraph [ref=e2]:
+    - text: Your request could not be processed.
+    - text: Please note that your reference ID is 083adf04-d738-4bb6-97ed-5a3b53cb40ee.
+    - text: If this issue persists, please contact
+    - generic [ref=e3]:
+      - generic [ref=e4]: support@realtor-help.invalid
+      - text: unblockrequest@realtor.com
+      - generic [ref=e5]: noreply@realtor.com
+    - text: with the above reference ID and any other pertinent details.
+    - text: We apologize for the inconvenience.
+  - iframe

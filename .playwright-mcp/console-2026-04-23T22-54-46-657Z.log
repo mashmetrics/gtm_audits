@@ -1,0 +1,26 @@
+[    1313ms] [LOG] focus ===> onfocus fired @ https://www.loopnet.com/:1024
+[    2857ms] [ERROR] Access to fetch at 'https://api.loopnet.com/event-tracker/api/CompanyFingerprinted' from origin 'https://www.loopnet.com' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://www.loopnet.com/:0
+[    2858ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://api.loopnet.com/event-tracker/api/CompanyFingerprinted:0
+[    2858ms] [ERROR] TypeError: Failed to fetch
+    at window.fetch (https://www.loopnet.com/Scripts/Global.bundle.js?v=jT-PPVGmsKgzyUlCRs_W2oeXOYOJZNQLukFHhScdbuk:1:5141)
+    at K (https://lib.csgpmarketplace.com/cdn/web-analytics/v1/pae-tracker/pae-tracker-0.2.0.js:2:5426)
+    at j (https://lib.csgpmarketplace.com/cdn/web-analytics/v1/pae-tracker/pae-tracker-0.2.0.js:2:5371)
+    at l.y (https://lib.csgpmarketplace.com/cdn/web-analytics/v1/pae-tracker/pae-tracker-0.2.0.js:2:8196)
+    at Object.I [as sendEvent] (https://lib.csgpmarketplace.com/cdn/web-analytics/v1/pae-tracker/pae-tracker-0.2.0.js:2:7921)
+    at <anonymous>:8:31
+    at <anonymous>:8:96
+    at https://www.googletagmanager.com/gtm.js?id=GTM-WC9LBB:1010:429
+    at NQ (https://www.googletagmanager.com/gtm.js?id=GTM-WC9LBB:1012:31)
+    at Jd.MQ (https://www.googletagmanager.com/gtm.js?id=GTM-WC9LBB:1009:92) @ https://lib.csgpmarketplace.com/cdn/web-analytics/v1/pae-tracker/pae-tracker-0.2.0.js:1
+[    2889ms] [ERROR] Access to fetch at 'https://api.loopnet.com/event-tracker/api/CompanyFingerprinted' from origin 'https://www.loopnet.com' has been blocked by CORS policy: Response to preflight request doesn't pass access control check: No 'Access-Control-Allow-Origin' header is present on the requested resource. @ https://www.loopnet.com/:0
+[    2890ms] [ERROR] Failed to load resource: net::ERR_FAILED @ https://api.loopnet.com/event-tracker/api/CompanyFingerprinted:0
+[    2900ms] TypeError: Failed to fetch
+    at window.fetch (https://www.loopnet.com/Scripts/Global.bundle.js?v=jT-PPVGmsKgzyUlCRs_W2oeXOYOJZNQLukFHhScdbuk:1:5141)
+    at K (https://lib.csgpmarketplace.com/cdn/web-analytics/v1/pae-tracker/pae-tracker-0.2.0.js:2:5491)
+    at async j (https://lib.csgpmarketplace.com/cdn/web-analytics/v1/pae-tracker/pae-tracker-0.2.0.js:2:5365)
+[    3983ms] [ERROR] Not signed in with the identity provider. @ https://www.loopnet.com/:0
+[    3985ms] [WARNING] <meta name="apple-mobile-web-app-capable" content="yes"> is deprecated. Please include <meta name="mobile-web-app-capable" content="yes"> @ https://www.loopnet.com/:0
+[    5285ms] [ERROR] [GSI_LOGGER]: FedCM get() rejects with NetworkError: Error retrieving a token. @ https://accounts.google.com/gsi/client:85
+[   10292ms] [WARNING] The resource https://www.loopnet.com/content/fonts/costarbrown/lineto-costar-brown-light.woff2?v=4fd63cc3b2caf7f3e05a43bbf8f9602d was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.loopnet.com/:0
+[   10292ms] [WARNING] The resource https://www.loopnet.com/content/fonts/costarbrown/lineto-costar-brown-regular.woff2?v=1559d0f6c6c4e0cf7329f53527713e41 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ https://www.loopnet.com/:0
+[   10292ms] [WARNING] The resource https://www.loopnet.com/Modules/Home/Content/Home.bundle.css?v=9sdLt0zcS1I3jBtUFXRvC8Iqzlsgpy8Hooy8h_abs6k was preloaded using link preload in Early Hints but not used within a few seconds from the window's load event. @ https://www.loopnet.com/:0

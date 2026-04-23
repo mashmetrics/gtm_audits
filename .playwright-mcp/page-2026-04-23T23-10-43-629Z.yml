@@ -1,0 +1,660 @@
+- generic [active] [ref=e1]:
+  - img
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - link "Skip to Main Content" [ref=e5] [cursor=pointer]:
+          - /url: "#main-content-link"
+        - generic [ref=e6]:
+          - generic [ref=e8]:
+            - paragraph [ref=e9]: If you are using a screen reader and are having problems using this website, please call 877-266-7300 for assistance.
+            - generic [ref=e13]:
+              - link "60 Month Financing! Learn More ›" [ref=e15] [cursor=pointer]:
+                - /url: /company/financing?sitecode=lsacll1d1
+                - img [ref=e16]
+                - text: 60 Month Financing! Learn More ›
+              - link "Free Next-Day Shipping on Furniture! *in select areas" [ref=e19] [cursor=pointer]:
+                - /url: /delivery/free-shipping
+                - img [ref=e20]
+                - text: Free Next-Day Shipping on Furniture!
+                - generic [ref=e22]: "*in select areas"
+              - link "Book a Video or In-store Appointment ›" [ref=e24] [cursor=pointer]:
+                - /url: /appointments
+                - img [ref=e25]
+                - text: Book a Video or In-store Appointment ›
+              - link "Shop All Furniture ›" [ref=e28] [cursor=pointer]:
+                - /url: /departments/furniture
+                - img [ref=e29]
+                - text: Shop All Furniture ›
+          - generic [ref=e31]:
+            - link "Help" [ref=e32] [cursor=pointer]:
+              - /url: /help
+            - link "Click here to visit our Find a Store Page" [ref=e34] [cursor=pointer]:
+              - /url: /stores
+              - img [ref=e35]
+              - text: Stores
+      - text:  
+      - generic [ref=e38]:
+        - search [ref=e42]:
+          - generic [ref=e43]:
+            - generic [ref=e44]: You can search for products by typing into this field. Or you can use the arrow key or tab key to look at our Trending Searches.
+            - textbox "You can search for products by typing into this field. Or you can use the arrow key or tab key to look at our Trending Searches." [ref=e45]:
+              - /placeholder: What can we help you find today?
+            - button "Perform Search" [ref=e47] [cursor=pointer]:
+              - img [ref=e48]
+        - link "LivingSpaces.com" [ref=e51] [cursor=pointer]:
+          - /url: /
+          - img [ref=e52]
+        - generic [ref=e55]:
+          - generic [ref=e56]:
+            - button "Your current ZIP code is 90638. Click here to change your store" [ref=e57] [cursor=pointer]:
+              - img [ref=e58]
+              - generic [ref=e60]: "90638"
+            - generic:
+              - generic:
+                - paragraph: Verify your ZIP for accurate delivery times and a seamless checkout experience.
+                - button "close":
+                  - img
+          - link "Click here to Sign Into your account or Create an Account. Or, use the down-arrow key to expand this menu" [ref=e63] [cursor=pointer]:
+            - /url: /user/sign-in
+            - img [ref=e64]
+          - link "No liked items yet. Click here to visit the liked items page" [ref=e66] [cursor=pointer]:
+            - /url: /liked-items/p135521
+            - img [ref=e67]
+          - menu [ref=e70]:
+            - menuitem "You have 0 items in your cart. Click here to go to the Shopping Cart Page." [ref=e71] [cursor=pointer]:
+              - img [ref=e72]
+    - navigation [ref=e76]:
+      - menubar "Main Navigation" [ref=e77]:
+        - menuitem "New" [ref=e78] [cursor=pointer]
+        - menuitem "Living Room" [ref=e79] [cursor=pointer]
+        - menuitem "Bedroom" [ref=e80] [cursor=pointer]
+        - menuitem "Mattresses" [ref=e81] [cursor=pointer]
+        - menuitem "Dining" [ref=e82] [cursor=pointer]
+        - menuitem "Home Office" [ref=e83] [cursor=pointer]
+        - menuitem "Kids + Teens" [ref=e84] [cursor=pointer]
+        - menuitem "Clearance" [ref=e85] [cursor=pointer]
+        - menuitem "More +" [ref=e86] [cursor=pointer]
+  - text:   • • •
+  - generic [ref=e87]:
+    - generic [ref=e88]: Main Content Starts Here
+    - main [ref=e89]:
+      - generic [ref=e93]:
+        - generic [ref=e95]:
+          - link "SPRING DEALS Season of Style" [ref=e96] [cursor=pointer]:
+            - /url: /deals
+            - generic [ref=e97]: SPRING DEALS
+            - generic [ref=e98]: Season of Style
+          - link "OUTDOOR DINING SETS Everyone's Favorites" [ref=e99] [cursor=pointer]:
+            - /url: /departments/outdoor/furniture/dining/sets/p746961
+            - generic [ref=e100]: OUTDOOR DINING SETS
+            - generic [ref=e101]: Everyone's Favorites
+          - link "NEW ARRIVALS See Our Latest Designs" [ref=e102] [cursor=pointer]:
+            - /url: /departments/featured/new-arrivals/p136716
+            - generic [ref=e103]: NEW ARRIVALS
+            - generic [ref=e104]: See Our Latest Designs
+        - generic [ref=e111]:
+          - link "Click here to find out more information" [ref=e112] [cursor=pointer]:
+            - /url: /departments/home-decor/spring
+          - generic [ref=e114]: Spring. Refresh Your Space
+        - generic [ref=e119]:
+          - generic [ref=e121]:
+            - link "Click here to find out more information" [ref=e122] [cursor=pointer]:
+              - /url: /departments/furniture/living-room
+              - img "Living Room" [ref=e124]
+              - heading "Living Room" [level=3] [ref=e125]
+            - generic [ref=e126]: Living Room
+          - generic [ref=e128]:
+            - link "Click here to find out more information" [ref=e129] [cursor=pointer]:
+              - /url: /departments/furniture/bedroom
+              - img "Bedroom" [ref=e131]
+              - heading "Bedroom" [level=3] [ref=e132]
+            - generic [ref=e133]: Bedroom
+          - generic [ref=e135]:
+            - link "Click here to find out more information" [ref=e136] [cursor=pointer]:
+              - /url: /departments/furniture/dining-room
+              - img "Dining Room" [ref=e138]
+              - heading "Dining Room" [level=3] [ref=e139]
+            - generic [ref=e140]: Dining Room
+          - generic [ref=e142]:
+            - link "Click here to find out more information" [ref=e143] [cursor=pointer]:
+              - /url: /departments/furniture/home-office
+              - img "Home Office" [ref=e145]
+              - heading "Home Office" [level=3] [ref=e146]
+            - generic [ref=e147]: Home Office
+          - generic [ref=e149]:
+            - link "Click here to find out more information" [ref=e150] [cursor=pointer]:
+              - /url: /departments/outdoor
+              - img "Outdoor" [ref=e152]
+              - heading "Outdoor" [level=3] [ref=e153]
+            - generic [ref=e154]: Outdoor
+          - generic [ref=e156]:
+            - link "Click here to find out more information" [ref=e157] [cursor=pointer]:
+              - /url: /departments/kids
+              - img "Kids + Teens" [ref=e159]
+              - heading "Kids + Teens" [level=3] [ref=e160]
+            - generic [ref=e161]: Kids + Teens
+        - generic [ref=e163]:
+          - generic [ref=e170]:
+            - link "Click here to find out more information" [ref=e171] [cursor=pointer]:
+              - /url: /filtered/departments/mattresses/sale-adjustable-bed-base-p136555-a11~1307-a15~595
+            - generic [ref=e173]: Adjustable Bases. Change Position. Discover More
+          - generic [ref=e180]:
+            - link "Click here to find out more information" [ref=e181] [cursor=pointer]:
+              - /url: /inspiration/catalogs/outdoor
+            - generic [ref=e183]: Outdoor Living. Tranquil Retreat. Create Your Oasis
+        - generic [ref=e186]:
+          - generic [ref=e188]:
+            - heading "Your Style Brought to Life | @livingspaces" [level=2] [ref=e190]:
+              - generic [ref=e191]:
+                - text: Your Style Brought to Life
+                - link "| @livingspaces" [ref=e192] [cursor=pointer]:
+                  - /url: https://www.instagram.com/livingspaces
+                  - generic [ref=e193]: 
+                  - generic [ref=e194]: "|"
+                  - generic [ref=e195]: "@livingspaces"
+            - link "Follow @livingspaces ›" [ref=e197] [cursor=pointer]:
+              - /url: https://www.instagram.com/livingspaces/
+          - generic [ref=e199]:
+            - generic [ref=e201]:
+              - link "Click here to find out more information" [ref=e202] [cursor=pointer]:
+                - /url: /inspiration/my-living-spaces
+                - paragraph [ref=e205]: "@atouchofsimplicitybyrana"
+              - generic [ref=e206]: "@atouchofsimplicitybyrana"
+            - generic [ref=e208]:
+              - link "Click here to find out more information" [ref=e209] [cursor=pointer]:
+                - /url: /inspiration/my-living-spaces
+                - paragraph [ref=e212]: "@littlejoymarket"
+              - generic [ref=e213]: "@littlejoymarket"
+            - generic [ref=e215]:
+              - link "Click here to find out more information" [ref=e216] [cursor=pointer]:
+                - /url: /inspiration/my-living-spaces
+                - generic [ref=e219]: "@blissful_design_studio"
+              - generic [ref=e220]: "@blissful_design_studio"
+        - link "Buy Now, Pay Later Payment Options" [ref=e222] [cursor=pointer]:
+          - /url: /company/payments
+          - img "Buy Now, Pay Later Payment Options" [ref=e223]
+        - generic [ref=e226]:
+          - heading "Shop by Style" [level=2] [ref=e230]
+          - generic [ref=e232]:
+            - generic [ref=e234]:
+              - link "Click here to find out more information" [ref=e235] [cursor=pointer]:
+                - /url: /departments/furniture/traditional/modern
+                - img "Modern Traditional" [ref=e237]
+                - heading "Modern Traditional" [level=3] [ref=e238]
+              - generic [ref=e239]: Modern Traditional
+            - generic [ref=e241]:
+              - link "Click here to find out more information" [ref=e242] [cursor=pointer]:
+                - /url: /departments/furniture/scandinavian/japandi
+                - img "Japandi" [ref=e244]
+                - heading "Japandi" [level=3] [ref=e245]
+              - generic [ref=e246]: Japandi
+            - generic [ref=e248]:
+              - link "Click here to find out more information" [ref=e249] [cursor=pointer]:
+                - /url: /departments/furniture/mid-century-modern
+                - img "Mid-Century" [ref=e251]
+                - heading "Mid-Century" [level=3] [ref=e252]
+              - generic [ref=e253]: Mid-Century
+            - generic [ref=e255]:
+              - link "Click here to find out more information" [ref=e256] [cursor=pointer]:
+                - /url: /departments/furniture/modern
+                - img "Modern" [ref=e258]
+                - heading "Modern" [level=3] [ref=e259]
+              - generic [ref=e260]: Modern
+            - generic [ref=e262]:
+              - link "Click here to find out more information" [ref=e263] [cursor=pointer]:
+                - /url: /departments/furniture/boho
+                - img "Boho" [ref=e265]
+                - heading "Boho" [level=3] [ref=e266]
+              - generic [ref=e267]: Boho
+            - generic [ref=e269]:
+              - link "Click here to find out more information" [ref=e270] [cursor=pointer]:
+                - /url: /departments/furniture/farmhouse
+                - img "Farmhouse" [ref=e272]
+                - heading "Farmhouse" [level=3] [ref=e273]
+              - generic [ref=e274]: Farmhouse
+            - generic [ref=e276]:
+              - link "Click here to find out more information" [ref=e277] [cursor=pointer]:
+                - /url: /departments/furniture/contemporary
+                - img "Contemporary" [ref=e279]
+                - heading "Contemporary" [level=3] [ref=e280]
+              - generic [ref=e281]: Contemporary
+            - generic [ref=e283]:
+              - link "Click here to find out more information" [ref=e284] [cursor=pointer]:
+                - /url: /departments/furniture/scandinavian
+                - img "Scandinavian" [ref=e286]
+                - heading "Scandinavian" [level=3] [ref=e287]
+              - generic [ref=e288]: Scandinavian
+            - generic [ref=e290]:
+              - link "Click here to find out more information" [ref=e291] [cursor=pointer]:
+                - /url: /departments/furniture/coastal
+                - img "Coastal" [ref=e293]
+                - heading "Coastal" [level=3] [ref=e294]
+              - generic [ref=e295]: Coastal
+            - generic [ref=e297]:
+              - link "Click here to find out more information" [ref=e298] [cursor=pointer]:
+                - /url: /departments/furniture/traditional
+                - img "Traditional" [ref=e300]
+                - heading "Traditional" [level=3] [ref=e301]
+              - generic [ref=e302]: Traditional
+            - generic [ref=e304]:
+              - link "Click here to find out more information" [ref=e305] [cursor=pointer]:
+                - /url: /departments/furniture/cottage
+                - img "Cottage" [ref=e307]
+                - heading "Cottage" [level=3] [ref=e308]
+              - generic [ref=e309]: Cottage
+            - link "Click here to find out more information" [ref=e312] [cursor=pointer]:
+              - /url: /departments/furniture/glam/p1345233
+              - img "Glam" [ref=e314]
+              - heading "Glam" [level=3] [ref=e315]
+        - generic [ref=e322]:
+          - link "Click here to find out more information" [ref=e323] [cursor=pointer]:
+            - /url: /inspiration/celebrity-designer/nate-berkus-and-jeremiah-brent/furniture/p793349
+          - generic [ref=e325]: Nate + Jeremiah For Living Spaces. Shop Designer Collections
+        - generic [ref=e330]:
+          - generic [ref=e332]:
+            - link "Click here to find out more information" [ref=e333] [cursor=pointer]:
+              - /url: /filtered/inspiration/celebrity-designer/nate-berkus-and-jeremiah-brent/furniture/p793349?sortby=launch_date+desc#productListingContainer
+              - img "New Nate + Jeremiah Furniture" [ref=e335]
+              - heading "New Nate + Jeremiah Furniture" [level=3] [ref=e336]
+            - generic [ref=e337]: New Nate + Jeremiah Furniture
+          - generic [ref=e339]:
+            - link "Click here to find out more information" [ref=e340] [cursor=pointer]:
+              - /url: /inspiration/celebrity-designer/nate-berkus-and-jeremiah-brent/furniture/living-room-p793349-a49~173#productListingContainer
+              - img "Nate + Jeremiah Living Room" [ref=e342]
+              - heading "Nate + Jeremiah Living Room" [level=3] [ref=e343]
+            - generic [ref=e344]: Nate + Jeremiah Living Room
+          - generic [ref=e346]:
+            - link "Click here to find out more information" [ref=e347] [cursor=pointer]:
+              - /url: /inspiration/celebrity-designer/nate-berkus-and-jeremiah-brent/furniture/dining-room-p793349-a49~187#productListingContainer
+              - img "Nate + Jeremiah Dining Room" [ref=e349]
+              - heading "Nate + Jeremiah Dining Room" [level=3] [ref=e350]
+            - generic [ref=e351]: Nate + Jeremiah Dining Room
+        - generic [ref=e353]:
+          - generic [ref=e360]:
+            - link "Click here to find out more information" [ref=e361] [cursor=pointer]:
+              - /url: /departments/home-decor
+            - generic [ref=e363]: Accessories For All. Special Touches. Happy Decorating
+          - generic [ref=e370]:
+            - link "Click here to find out more information" [ref=e371] [cursor=pointer]:
+              - /url: /departments/custom-upholstery/affordable/p1687821
+            - generic [ref=e373]: Customizable Collection. Mingle Your Way. Shop Now
+        - generic [ref=e376]:
+          - heading "Shop by Collection" [level=2] [ref=e380]
+          - generic [ref=e382]:
+            - generic [ref=e384]:
+              - link "Click here to find out more information" [ref=e385] [cursor=pointer]:
+                - /url: /brands/crypton
+                - img "Crypton" [ref=e387]
+                - heading "Crypton" [level=3] [ref=e388]
+              - generic [ref=e389]: Crypton Home Fabric
+            - generic [ref=e391]:
+              - link "Click here to find out more information" [ref=e392] [cursor=pointer]:
+                - /url: /brands/flexsteel
+                - img "Flexsteel" [ref=e394]
+                - heading "Flexsteel" [level=3] [ref=e395]
+              - generic [ref=e396]: Flexsteel
+            - generic [ref=e398]:
+              - link "Click here to find out more information" [ref=e399] [cursor=pointer]:
+                - /url: /brands/the-essentials
+                - img "The Essentials" [ref=e401]
+                - heading "The Essentials" [level=3] [ref=e402]
+              - generic [ref=e403]: The Essentials
+            - generic [ref=e405]:
+              - link "Click here to find out more information" [ref=e406] [cursor=pointer]:
+                - /url: /departments/furniture/popular/bonaterra-collection
+                - img "Bonaterra II" [ref=e408]
+                - heading "Bonaterra II" [level=3] [ref=e409]
+              - generic [ref=e410]: Bonaterra
+            - generic [ref=e412]:
+              - link "Click here to find out more information" [ref=e413] [cursor=pointer]:
+                - /url: /departments/furniture/popular/dean-collection
+                - img "Dean" [ref=e415]
+                - heading "Dean" [level=3] [ref=e416]
+              - generic [ref=e417]: Dean
+            - generic [ref=e419]:
+              - link "Click here to find out more information" [ref=e420] [cursor=pointer]:
+                - /url: /departments/furniture/popular/jolene-collection
+                - img "Jolene" [ref=e422]
+                - heading "Jolene" [level=3] [ref=e423]
+              - generic [ref=e424]: Jolene
+            - generic [ref=e426]:
+              - link "Click here to find out more information" [ref=e427] [cursor=pointer]:
+                - /url: /departments/furniture/popular/alton-collection
+                - img "Alton" [ref=e429]
+                - heading "Alton" [level=3] [ref=e430]
+              - generic [ref=e431]: Alton
+            - generic [ref=e433]:
+              - link "Click here to find out more information" [ref=e434] [cursor=pointer]:
+                - /url: /departments/furniture/popular/belinha-collection
+                - img "Belinha" [ref=e436]
+                - heading "Belinha" [level=3] [ref=e437]
+              - generic [ref=e438]: Belinha
+            - generic [ref=e440]:
+              - link "Click here to find out more information" [ref=e441] [cursor=pointer]:
+                - /url: /departments/furniture/popular/pierce-collection
+                - img "Pierce" [ref=e443]
+                - heading "Pierce" [level=3] [ref=e444]
+              - generic [ref=e445]: Pierce
+            - generic [ref=e447]:
+              - link "Click here to find out more information" [ref=e448] [cursor=pointer]:
+                - /url: /departments/furniture/popular/allie-collection
+                - img "Allie" [ref=e450]
+                - heading "Allie" [level=3] [ref=e451]
+              - generic [ref=e452]: Allie
+            - generic [ref=e454]:
+              - link "Click here to find out more information" [ref=e455] [cursor=pointer]:
+                - /url: /departments/furniture/popular/luca-collection
+                - img "Luca" [ref=e457]
+                - heading "Luca" [level=3] [ref=e458]
+              - generic [ref=e459]: Luca
+            - generic [ref=e461]:
+              - link "Click here to find out more information" [ref=e462] [cursor=pointer]:
+                - /url: /departments/furniture/popular/araceli-collection
+                - img "Araceli" [ref=e464]
+                - heading "Araceli" [level=3] [ref=e465]
+              - generic [ref=e466]: Araceli
+            - generic [ref=e468]:
+              - link "Click here to find out more information" [ref=e469] [cursor=pointer]:
+                - /url: /departments/furniture/popular/jaxon-collection
+                - img "Jaxon" [ref=e471]
+                - heading "Jaxon" [level=3] [ref=e472]
+              - generic [ref=e473]: Jaxon
+        - generic [ref=e475]:
+          - heading "Keep Things Fresh and Fun" [level=2] [ref=e478]
+          - generic [ref=e479]:
+            - generic [ref=e480]:
+              - link "Click here to read more about 10 Home Decor Trends That Will Be Big in Spring 2026, According to Designers article" [ref=e481] [cursor=pointer]:
+                - /url: /inspiration/ideas-advice/styles/10-home-decor-trends-that-will-be-big-in-spring
+              - link "Styles" [ref=e482] [cursor=pointer]:
+                - /url: /inspiration/ideas-advice/styles
+              - link "10 Home Decor Trends That Will Be Big in Spring 2026, According to Designers" [ref=e483] [cursor=pointer]:
+                - /url: /inspiration/ideas-advice/styles/10-home-decor-trends-that-will-be-big-in-spring
+            - generic [ref=e484]:
+              - link "Click here to read more about 12 Spring Color Palettes That Are A Breath of Fresh Air article" [ref=e485] [cursor=pointer]:
+                - /url: /inspiration/ideas-advice/decor-tips/spring-color-palettes-that-are-a-breath-of-fresh-air
+              - link "Decor Tips" [ref=e486] [cursor=pointer]:
+                - /url: /inspiration/ideas-advice/decor-tips
+              - link "12 Spring Color Palettes That Are A Breath of Fresh Air" [ref=e487] [cursor=pointer]:
+                - /url: /inspiration/ideas-advice/decor-tips/spring-color-palettes-that-are-a-breath-of-fresh-air
+            - generic [ref=e488]:
+              - link "Click here to read more about 8 Spring Bedroom Ideas to Welcome In a New Season article" [ref=e489] [cursor=pointer]:
+                - /url: /inspiration/ideas-advice/decor-tips/spring-bedroom-ideas
+              - link "Decor Tips" [ref=e490] [cursor=pointer]:
+                - /url: /inspiration/ideas-advice/decor-tips
+              - link "8 Spring Bedroom Ideas to Welcome In a New Season" [ref=e491] [cursor=pointer]:
+                - /url: /inspiration/ideas-advice/decor-tips/spring-bedroom-ideas
+            - generic [ref=e492]:
+              - link "Click here to read more about The Easiest, Fastest Spring Cleaning Checklist You'll Ever Complete…We Promise! article" [ref=e493] [cursor=pointer]:
+                - /url: /inspiration/ideas-advice/guides/the-easiest-fastest-spring-cleaning-checklist-youll-ever-complete-we-promise
+              - link "Guides" [ref=e494] [cursor=pointer]:
+                - /url: /inspiration/ideas-advice/guides
+              - link "The Easiest, Fastest Spring Cleaning Checklist You'll Ever Complete…We Promise!" [ref=e495] [cursor=pointer]:
+                - /url: /inspiration/ideas-advice/guides/the-easiest-fastest-spring-cleaning-checklist-youll-ever-complete-we-promise
+        - generic [ref=e497]:
+          - generic [ref=e498]:
+            - heading "Ideas for Your Home" [level=2] [ref=e500]
+            - link "View All Catalogs" [ref=e501] [cursor=pointer]:
+              - /url: /inspiration/catalogs
+          - generic [ref=e503]:
+            - link "presentation Color Drenching" [ref=e505] [cursor=pointer]:
+              - /url: /inspiration/catalogs/color-drenching
+              - img "presentation" [ref=e506]
+              - generic [ref=e507]: Color Drenching
+            - link "presentation Cozy Interiors" [ref=e509] [cursor=pointer]:
+              - /url: /inspiration/catalogs/cozy-interior-style
+              - img "presentation" [ref=e510]
+              - generic [ref=e511]: Cozy Interiors
+            - link "presentation Earthy Neutrals" [ref=e513] [cursor=pointer]:
+              - /url: /inspiration/catalogs/earthy-neutrals
+              - img "presentation" [ref=e514]
+              - generic [ref=e515]: Earthy Neutrals
+            - link "presentation Kids + Teens" [ref=e517] [cursor=pointer]:
+              - /url: /inspiration/catalogs/kids-teens
+              - img "presentation" [ref=e518]
+              - generic [ref=e519]: Kids + Teens
+            - link "presentation College Apartment Bedroom" [ref=e521] [cursor=pointer]:
+              - /url: /inspiration/catalogs/college-apartment-bedroom
+              - img "presentation" [ref=e522]
+              - generic [ref=e523]: College Apartment Bedroom
+            - link "presentation Curved Furniture" [ref=e525] [cursor=pointer]:
+              - /url: /inspiration/catalogs/curved-furniture
+              - img "presentation" [ref=e526]
+              - generic [ref=e527]: Curved Furniture
+            - link "presentation Outdoor Living" [ref=e529] [cursor=pointer]:
+              - /url: /inspiration/catalogs/outdoor
+              - img "presentation" [ref=e530]
+              - generic [ref=e531]: Outdoor Living
+            - link "presentation Trending Sofa Colors" [ref=e533] [cursor=pointer]:
+              - /url: /inspiration/catalogs/sofa-colors
+              - img "presentation" [ref=e534]
+              - generic [ref=e535]: Trending Sofa Colors
+            - link "presentation Self Care" [ref=e537] [cursor=pointer]:
+              - /url: /inspiration/catalogs/self-care
+              - img "presentation" [ref=e538]
+              - generic [ref=e539]: Self Care
+            - link "presentation Home Color Palettes" [ref=e541] [cursor=pointer]:
+              - /url: /inspiration/catalogs/home-color-palettes
+              - img "presentation" [ref=e542]
+              - generic [ref=e543]: Home Color Palettes
+            - link "presentation Home Decor" [ref=e545] [cursor=pointer]:
+              - /url: /inspiration/catalogs/home-decor
+              - img "presentation" [ref=e546]
+              - generic [ref=e547]: Home Decor
+            - link "presentation Biophilic Design" [ref=e549] [cursor=pointer]:
+              - /url: /inspiration/catalogs/biophilic-design
+              - img "presentation" [ref=e550]
+              - generic [ref=e551]: Biophilic Design
+        - generic [ref=e556]:
+          - link "Click here to find out more information" [ref=e559] [cursor=pointer]:
+            - /url: https://www.instagram.com/livingspaces
+            - img "Follow Us" [ref=e561]
+            - heading "Follow Us" [level=3] [ref=e562]
+            - generic [ref=e564]: See what’s happening on social @livingspaces
+          - link "Click here to find out more information" [ref=e567] [cursor=pointer]:
+            - /url: /company/trade-program
+            - img "Commercial + Trade Program" [ref=e569]
+            - heading "Commercial + Trade Program" [level=3] [ref=e570]
+            - generic [ref=e572]: Let us help with your vision
+          - generic [ref=e574]:
+            - link "Click here to find out more information" [ref=e575] [cursor=pointer]:
+              - /url: /company/design
+              - img "Designing Spaces" [ref=e577]
+              - heading "Designing Spaces" [level=3] [ref=e578]
+              - generic [ref=e580]: Get virtual design help from our experts
+            - generic [ref=e581]: Designing Spaces. Get virtual design help from our experts
+          - generic [ref=e583]:
+            - link "Click here to find out more information" [ref=e584] [cursor=pointer]:
+              - /url: /company/careers
+              - img "We’re Hiring" [ref=e586]
+              - heading "We’re Hiring" [level=3] [ref=e587]
+              - generic [ref=e589]: Furnish your future and join the journey
+            - generic [ref=e590]: We’re Hiring. Furnish your future and join the journey
+    - generic [ref=e592]:
+      - heading "Living Spaces FAQs" [level=2] [ref=e593]
+      - heading [level=2]
+      - heading "What makes Living Spaces a great choice for furnishing my home?" [level=3] [ref=e594]
+      - paragraph [ref=e595]: At Living Spaces, we're dedicated to helping you create a home you love. We offer a wide selection of stylish, high-quality furniture at competitive prices, ensuring you get the best value. Our commitment to customer satisfaction means you'll find a welcoming atmosphere and helpful associates ready to assist you in discovering pieces that perfectly match your style and needs. Plus, with flexible delivery options and a comprehensive warranty, you can shop with confidence.
+      - heading "How can I be sure I'm getting the best possible price for my furniture?" [level=3] [ref=e596]
+      - paragraph [ref=e597]: We believe beautiful furniture shouldn't break the bank. Living Spaces is committed to offering exceptional value through competitive pricing on all our collections. We regularly review our prices to ensure you're getting fantastic deals. Keep an eye out for special promotions and sales events to maximize your savings even further!
+      - heading "What styles of furniture can I expect to find at Living Spaces?" [level=3] [ref=e598]
+      - paragraph [ref=e599]: From contemporary chic to timeless traditional, Living Spaces offers a diverse range of styles to suit every taste. Whether you're looking for modern minimalist designs, cozy farmhouse charm, or elegant transitional pieces, our extensive inventory has something for everyone. Explore our curated collections to find furniture that reflects your unique personality and enhances your living space.
+      - heading "Are there any special services or benefits available to make my furniture shopping experience easier?" [level=3] [ref=e600]
+      - paragraph [ref=e601]: Absolutely! Living Spaces strives to make your furniture journey as smooth as possible. We offer convenient delivery services, including full-service options with assembly and debris removal, to get your new pieces set up without hassle. Our knowledgeable team is always on hand to provide personalized recommendations and answer any questions. Additionally, our Care Free Plan offers extended protection for your peace of mind.
+      - heading "What is the warranty coverage on Living Spaces furniture, and what does it mean for my purchase?" [level=3] [ref=e602]
+      - paragraph [ref=e603]: We stand behind the quality of our furniture. Most items come with a one-year limited warranty covering manufacturer defects, giving you assurance in your purchase. For specific items like sofa frames and springs, we offer an extended three-year warranty against structural defects. This commitment to quality ensures you can enjoy your new furniture for years to come.
+    - generic [ref=e605]:
+      - generic [ref=e606]:
+        - text: This website utilizes cookies and other tracking technologies ("Cookies") to enable essential site functionality, as well as for analytics, personalization, marketing and targeted advertising.
+        - link "Privacy Policy" [ref=e607] [cursor=pointer]:
+          - /url: /privacy-policy
+      - generic [ref=e608]:
+        - button "Opt Out" [ref=e609] [cursor=pointer]
+        - button "Got It!" [ref=e610] [cursor=pointer]
+  - contentinfo [ref=e611]:
+    - generic [ref=e613]:
+      - generic [ref=e614]:
+        - generic [ref=e615]:
+          - generic [ref=e616]: Help Tools
+          - generic [ref=e617]:
+            - generic [ref=e618]:
+              - link "Help Center" [ref=e619] [cursor=pointer]:
+                - /url: /help
+              - link "Contact Us" [ref=e620] [cursor=pointer]:
+                - /url: /help/contact-us
+              - link "Directions" [ref=e621] [cursor=pointer]:
+                - /url: /stores
+              - link "FAQs" [ref=e622] [cursor=pointer]:
+                - /url: /support
+              - link "Shipping FAQs" [ref=e623] [cursor=pointer]:
+                - /url: /company/shipping-faqs
+              - link "Track Delivery" [ref=e624] [cursor=pointer]:
+                - /url: /track-delivery
+              - link "Delivery Options" [ref=e625] [cursor=pointer]:
+                - /url: /delivery
+            - generic [ref=e626]:
+              - link "Delivery Fit Guide" [ref=e627] [cursor=pointer]:
+                - /url: /delivery/guide
+              - link "Payment Options" [ref=e628] [cursor=pointer]:
+                - /url: /company/payments
+              - link "Financing" [ref=e629] [cursor=pointer]:
+                - /url: /company/financing?sitecode=lsacfl0d1
+              - link "Warranty" [ref=e630] [cursor=pointer]:
+                - /url: /help/warranty
+              - link "Return Policy" [ref=e631] [cursor=pointer]:
+                - /url: /company/terms-and-conditions#return_policy
+              - link "Certificate of Insurance" [ref=e632] [cursor=pointer]:
+                - /url: /support/delivery-shipping/certificate-of-insurance
+              - link "Sitemap" [ref=e633] [cursor=pointer]:
+                - /url: /sitemap
+        - generic [ref=e634]:
+          - generic [ref=e635]: Our Company
+          - generic [ref=e637]:
+            - link "About Us" [ref=e638] [cursor=pointer]:
+              - /url: /company/about-us
+            - link "Community" [ref=e639] [cursor=pointer]:
+              - /url: /company/giving
+            - link "Careers - Now Hiring!" [ref=e640] [cursor=pointer]:
+              - /url: /company/careers
+            - link "Low Price Guarantee" [ref=e641] [cursor=pointer]:
+              - /url: /company/low-price-guarantee
+            - link "Outlet Centers" [ref=e642] [cursor=pointer]:
+              - /url: /stores/clearance-centers
+            - link "Accessibility Statement" [ref=e643] [cursor=pointer]:
+              - /url: /company/accessibility-statement
+        - generic [ref=e644]:
+          - generic [ref=e645]: Resources
+          - generic [ref=e647]:
+            - link "Care Free Plan" [ref=e648] [cursor=pointer]:
+              - /url: /help/care-free-plan
+            - link "Ideas + Advice" [ref=e649] [cursor=pointer]:
+              - /url: /inspiration/ideas-advice
+            - link "Coupons" [ref=e650] [cursor=pointer]:
+              - /url: /company/coupons
+            - link "Trade Program" [ref=e651] [cursor=pointer]:
+              - /url: /company/trade-program
+            - link "Contract Grade Furniture" [ref=e652] [cursor=pointer]:
+              - /url: /departments/furniture/contract-grade-furniture
+            - link "About Our Ads" [ref=e653] [cursor=pointer]:
+              - /url: /company/about-our-ads
+            - link "3D Room Designer" [ref=e654] [cursor=pointer]:
+              - /url: /inspiration/3d-room-designer/p135716
+            - link "Build Your Own Sectional" [ref=e655] [cursor=pointer]:
+              - /url: /departments/custom-upholstery/sectional-builder
+            - link "Fabric Swatches" [ref=e656] [cursor=pointer]:
+              - /url: /departments/custom-upholstery/color-swatches
+            - link "Virtual Design Services" [ref=e657] [cursor=pointer]:
+              - /url: /company/design
+            - link "Do Not Share/Sell Information" [ref=e658] [cursor=pointer]:
+              - /url: /company/privacy-policy/preferences
+        - generic [ref=e659]:
+          - generic [ref=e660]: Stores
+          - generic [ref=e662]:
+            - link "Store Locator" [ref=e663] [cursor=pointer]:
+              - /url: /stores
+            - link "Appointments" [ref=e664] [cursor=pointer]:
+              - /url: /appointments
+          - generic [ref=e665]: Connect With Us
+          - generic [ref=e666]:
+            - link "Pinterest" [ref=e668] [cursor=pointer]:
+              - /url: https://pinterest.com/livingspaces/
+              - img [ref=e669]
+              - text: Pinterest
+            - link "Facebook" [ref=e672] [cursor=pointer]:
+              - /url: https://www.facebook.com/livingspaces
+              - img [ref=e673]
+              - text: Facebook
+            - link "Instagram" [ref=e676] [cursor=pointer]:
+              - /url: https://www.instagram.com/livingspaces/
+              - img [ref=e677]
+              - text: Instagram
+            - link "YouTube" [ref=e680] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/livingspaces
+              - img [ref=e681]
+              - text: YouTube
+            - link "TikTok" [ref=e684] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@living.spaces
+              - img [ref=e685]
+              - text: TikTok
+            - link "RSS Feed" [ref=e688] [cursor=pointer]:
+              - /url: /rssFeed.xml
+              - img [ref=e689]
+              - text: RSS Feed
+          - button "Click For Accessibility" [ref=e692] [cursor=pointer]:
+            - img [ref=e694]
+            - generic [ref=e696]: Click For Accessibility
+          - generic [ref=e697]:
+            - generic [ref=e698]: "Accepted Payments:"
+            - generic [ref=e699]:
+              - img "Visa" [ref=e701]
+              - img "Mastercard" [ref=e703]
+              - img "Discover" [ref=e705]
+              - img "American Express" [ref=e707]
+              - link "Synchrony" [ref=e709] [cursor=pointer]:
+                - /url: /company/financing
+                - img "Synchrony" [ref=e710]
+              - img "Apple Pay" [ref=e712]
+              - img "Pay Pal" [ref=e714]
+              - img "Klarna" [ref=e716]
+              - img "Affirm" [ref=e718]
+              - link "Clerq" [ref=e720] [cursor=pointer]:
+                - /url: /support/payments/pay-by-bank
+                - img "Clerq" [ref=e721]
+      - generic [ref=e725]:
+        - generic [ref=e726]: Subscribe to our emails for a chance to WIN a $500 Living Spaces Gift Card.
+        - generic [ref=e727]:
+          - button "Join our mailing list" [ref=e728] [cursor=pointer]: Sign Up
+          - generic [ref=e729]: "*Unsubscribe anytime. Winners drawn monthly."
+      - text: 
+      - generic [ref=e730]:
+        - list "bottom menu links" [ref=e731]:
+          - listitem [ref=e732]:
+            - link "Terms & Conditions" [ref=e733] [cursor=pointer]:
+              - /url: /company/terms-and-conditions
+          - listitem [ref=e734]:
+            - text: "|"
+            - link "Terms of Use" [ref=e735] [cursor=pointer]:
+              - /url: /company/terms-of-use
+          - listitem [ref=e736]:
+            - text: "|"
+            - link "Privacy Policy" [ref=e737] [cursor=pointer]:
+              - /url: /company/privacy-policy
+          - listitem [ref=e738]:
+            - text: "|"
+            - generic [ref=e739]: © 2026 Living Spaces, All rights reserved.
+            - generic [ref=e740]: "Session ID: 846 084 358"
+        - generic [ref=e741]:
+          - generic [ref=e742]:
+            - img [ref=e743]
+            - text: Text Us at
+            - link "1-877-702-5250" [ref=e745] [cursor=pointer]:
+              - /url: sms:+18777025250
+            - generic [ref=e746]: (7am-9pm PST)
+          - generic [ref=e747]:
+            - text: Chat Us
+            - link "Click here to start a chat with one of our customer representative agents" [ref=e748] [cursor=pointer]:
+              - /url: "#"
+              - text: Here
+  - textbox [ref=e749]
+  - iframe [ref=e750]:
+    

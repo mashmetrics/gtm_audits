@@ -1,0 +1,443 @@
+- generic [ref=e2]:
+  - banner [ref=e5]:
+    - link "Skip to content" [ref=e6] [cursor=pointer]:
+      - /url: "#main"
+    - link "The Nature Conservancy logo." [ref=e7] [cursor=pointer]:
+      - /url: /en-us/
+      - img "The Nature Conservancy logo." [ref=e8]
+    - list [ref=e9]:
+      - listitem [ref=e10]:
+        - link "Show search" [ref=e11] [cursor=pointer]:
+          - /url: "#cd-search"
+          - text: Show search
+      - listitem [ref=e13]:
+        - link "Donate" [ref=e14] [cursor=pointer]:
+          - /url: https://preserve.nature.org/page/80429/donate/1
+    - list [ref=e15]:
+      - listitem [ref=e16]:
+        - link "Primary navigation" [ref=e17] [cursor=pointer]:
+          - /url: "#cd-primary-nav"
+  - main [ref=e19]:
+    - generic [ref=e21]:
+      - heading "The Nature Conservancy" [level=1]
+      - banner [ref=e22]:
+        - figure "image caption and credit" [ref=e26]:
+          - img "a baby kit fox looking up at its mother." [ref=e28]
+          - button "image caption and credit" [ref=e29] [cursor=pointer]: i
+    - generic [ref=e32]:
+      - generic [ref=e35]:
+        - generic [ref=e36]:
+          - heading "Stepping Up Progress in this Defining Decade" [level=2] [ref=e37]
+          - paragraph [ref=e38]: Alongside communities, we’re urgently clearing obstacles and finding solutions to the climate and biodiversity crises.
+        - generic [ref=e40]:
+          - generic [ref=e41]:
+            - link "Who We Are" [ref=e42] [cursor=pointer]:
+              - /url: /en-us/about-us/who-we-are/
+            - paragraph [ref=e43]: We are dedicated staff, scientists and members advancing effective, lasting conservation in more than 80 countries and territories.
+          - generic [ref=e44]:
+            - link "What We Do" [ref=e45] [cursor=pointer]:
+              - /url: /en-us/what-we-do/our-priorities/
+            - paragraph [ref=e46]: To make the highest possible impact on the climate and biodiversity crises between now and 2030, we’re developing breakthrough ideas, amplifying local leaders and influencing policy.
+          - generic [ref=e47]:
+            - link "How To Help" [ref=e48] [cursor=pointer]:
+              - /url: /en-us/get-involved/how-to-help/
+            - paragraph [ref=e49]: There are so many ways to make positive change for our planet. Volunteer with us. Learn how to reduce your carbon footprint. Donate to conservation work.
+          - generic [ref=e50]:
+            - link "Where We Work" [ref=e51] [cursor=pointer]:
+              - /url: /en-us/about-us/where-we-work/
+            - paragraph [ref=e52]: Dense rainforests, remote coral reefs and the hearts of major cities. Our strategies are as diverse as the habitats and geographies in which we work.
+      - generic [ref=e55]:
+        - figure "image caption and credit" [ref=e57]:
+          - button "image caption and credit" [ref=e58] [cursor=pointer]: i
+          - generic:
+            - img "Forest located on The Nature Conservancy's Cascade Head Preserve, north of Lincoln City, Oregon."
+        - generic [ref=e61]:
+          - heading "Our Mission" [level=2] [ref=e62]
+          - heading "Conserving the lands and waters on which all life depends" [level=3] [ref=e63]
+          - paragraph [ref=e64]: Every acre we protect and every river mile we restore begins with you. Your support helps us take on the dual threats of climate change and biodiversity loss across 80+ countries and territories.
+          - link "Donate Now" [ref=e66] [cursor=pointer]:
+            - /url: https://preserve.nature.org/page/80429/donate/1
+        - generic [ref=e68]:
+          - heading "Get our latest conservation news and see how we’re protecting our natural world." [level=3] [ref=e69]
+          - generic [ref=e71]:
+            - generic [ref=e72]:
+              - generic [ref=e73] [cursor=pointer]: "Email address:"
+              - searchbox "input email" [ref=e74]
+            - button "Sign Up" [ref=e75] [cursor=pointer]
+      - generic [ref=e78]:
+        - generic [ref=e79]:
+          - heading "Our Goals for 2030" [level=2] [ref=e80]
+          - paragraph [ref=e81]: We’re racing to hit these targets to help the world reverse climate change and biodiversity loss. Together, we find the paths to make change possible.
+          - link "View Our Priorities" [ref=e82] [cursor=pointer]:
+            - /url: /en-us/what-we-do/our-priorities/
+        - list [ref=e84]:
+          - listitem [ref=e85]:
+            - generic [ref=e86]:
+              - generic [ref=e87]:
+                - img "CO2 icon"
+              - heading "3B" [level=3] [ref=e88]
+            - paragraph [ref=e89]: Avoid or sequester 3 billion metric tons of carbon dioxide emissions annually—the same as taking 650 million cars off the road every year.
+          - listitem [ref=e90]:
+            - generic [ref=e91]:
+              - generic [ref=e92]:
+                - img "People Icon"
+              - heading "100M" [level=3] [ref=e93]
+            - paragraph [ref=e94]: Help 100 million people at severe risk of climate-related emergencies by safeguarding habitats that protect communities.
+          - listitem [ref=e95]:
+            - generic [ref=e96]:
+              - generic [ref=e97]:
+                - img "Land icon"
+              - heading "650M" [level=3] [ref=e98]
+            - paragraph [ref=e99]: Conserve 650 million hectares—a land area twice the size of India—of biodiverse habitats such as forests, grasslands and desert.
+          - listitem [ref=e100]:
+            - generic [ref=e101]:
+              - generic [ref=e102]:
+                - img "Ocean icon"
+              - heading "4B" [level=3] [ref=e103]
+            - paragraph [ref=e104]: Conserve 4 billion hectares of marine habitat—more than 10% of the world’s oceans—through protected areas, sustainable fishing and more.
+          - listitem [ref=e105]:
+            - generic [ref=e106]:
+              - generic [ref=e107]:
+                - img "River icon"
+              - heading "1M+30M" [level=3] [ref=e108]
+            - paragraph [ref=e109]: Conserve 1 million kilometers of rivers—enough to stretch 25 times around the globe—plus 30 million hectares of lakes and wetlands.
+          - listitem [ref=e110]:
+            - generic [ref=e111]:
+              - generic [ref=e112]:
+                - img "Partnership icon"
+              - heading "45M" [level=3] [ref=e113]
+            - paragraph [ref=e114]: Support the leadership of 45 million people from Indigenous and local communities in stewarding their environment and securing rights.
+      - generic [ref=e116]:
+        - generic [ref=e117]:
+          - heading "What’s New in Nature" [level=2] [ref=e118]
+          - paragraph [ref=e119]: Recent updates, immersive stories and informative educational articles from around The Nature Conservancy.
+        - list [ref=e120]:
+          - listitem [ref=e121]:
+            - link "A New Kind of Conservation How one woman's stand for Mianus River Gorge showed the power of community-led conservation. Read Our Origin Story" [ref=e125] [cursor=pointer]:
+              - /url: /en-us/about-us/where-we-work/united-states/new-york/stories-in-new-york/mianus-birthplace/
+              - generic [ref=e126]:
+                - heading "A New Kind of Conservation" [level=3] [ref=e127]
+                - paragraph [ref=e128]: How one woman's stand for Mianus River Gorge showed the power of community-led conservation.
+                - generic [ref=e129]: Read Our Origin Story
+          - listitem [ref=e130]:
+            - link "Rescuing a Rare Salamander After Hurricane Helene devastated their habitat, a rescue mission is launched to save the Hickory Nut Gorge Green Salamander. Learn More" [ref=e134] [cursor=pointer]:
+              - /url: /en-us/about-us/where-we-work/united-states/north-carolina/stories-in-north-carolina/hickory-nut-gorge-green-salamander-recovery-program/
+              - generic [ref=e135]:
+                - heading "Rescuing a Rare Salamander" [level=3] [ref=e136]
+                - paragraph [ref=e137]: After Hurricane Helene devastated their habitat, a rescue mission is launched to save the Hickory Nut Gorge Green Salamander.
+                - generic [ref=e138]: Learn More
+      - generic [ref=e140]:
+        - generic [ref=e143]:
+          - paragraph [ref=e144]: Nature Conservancy Magazine
+          - heading "A Starrier Night" [level=2] [ref=e145]
+          - paragraph [ref=e146]: In the past decade, our planet has rapidly lost its night sky. In response, West Texas created the largest international dark-sky reserve on Earth.
+          - generic [ref=e147]:
+            - link "read the article" [ref=e148] [cursor=pointer]:
+              - /url: /en-us/magazine/magazine-articles/international-dark-sky-reserve/
+            - link "more magazine stories" [ref=e149] [cursor=pointer]:
+              - /url: /en-us/magazine/
+        - figure "view image caption and credits" [ref=e150]:
+          - img "the milky way lights up the sky, silhouetting ponderosa pine trees." [ref=e152]
+          - button "view image caption and credits" [ref=e153] [cursor=pointer]: i
+      - generic [ref=e155]:
+        - heading "Earth Day for All" [level=2] [ref=e158]
+        - generic [ref=e164]:
+          - link "A rocky outcropping in the foreground and a mountain range with trees in the distance. Earth Day Guide We don’t have to tell you that this big, amazing planet we share is facing some serious challenges. That’s why this Earth Day Guide is here to help you take action." [ref=e165] [cursor=pointer]:
+            - /url: /en-us/membership-and-giving/earth-day-guide/
+            - generic [ref=e166]:
+              - img "A rocky outcropping in the foreground and a mountain range with trees in the distance." [ref=e168]
+              - generic [ref=e170]:
+                - heading "Earth Day Guide" [level=3] [ref=e171]
+                - paragraph [ref=e172]: We don’t have to tell you that this big, amazing planet we share is facing some serious challenges. That’s why this Earth Day Guide is here to help you take action.
+                - paragraph
+          - link "Illustration of wildflowers in a pollinator garden. Pollinator Paradise Want to help pollinators? In addition to supporting The Nature Conservancy’s work protecting and restoring habitat, the best thing you can do is to make your home, school, workplace or neighborhood pollinator friendly. By Lisa Bramen" [ref=e173] [cursor=pointer]:
+            - /url: /en-us/magazine/magazine-articles/pollinator-paradise/
+            - generic [ref=e174]:
+              - img "Illustration of wildflowers in a pollinator garden." [ref=e176]
+              - generic [ref=e177]:
+                - heading "Pollinator Paradise" [level=3] [ref=e178]
+                - paragraph [ref=e179]: Want to help pollinators? In addition to supporting The Nature Conservancy’s work protecting and restoring habitat, the best thing you can do is to make your home, school, workplace or neighborhood pollinator friendly.
+                - paragraph [ref=e180]: By Lisa Bramen
+          - link "Two hands hold on to different parts of a carrot. Earth Day for Families Explore, play and connect together. This family-friendly Earth Day page brings kids and caretakers together to enjoy nature with simple, fun activities they can enjoy anywhere." [ref=e181] [cursor=pointer]:
+            - /url: /en-us/about-us/who-we-are/how-we-work/youth-engagement/nature-lab/youth-editorial-campaign/
+            - generic [ref=e182]:
+              - img "Two hands hold on to different parts of a carrot." [ref=e184]
+              - generic [ref=e185]:
+                - heading "Earth Day for Families" [level=3] [ref=e186]
+                - paragraph [ref=e187]: Explore, play and connect together. This family-friendly Earth Day page brings kids and caretakers together to enjoy nature with simple, fun activities they can enjoy anywhere.
+                - paragraph
+          - link "golden sunshine rays burst through clouds above the grand canyon. Protect Conservation Funding Sign our pledge and tell your U.S. representatives that all the lands, waters and wildlife we depend on are depending on us to protect them." [ref=e188] [cursor=pointer]:
+            - /url: https://preserve.nature.org/page/167450/action/1?engrid_session=ODc3ZTE2YzctNGZkMy00NTQyLTgyNGQtNDQ5YzE5MjFiN2U0fDE3NzUwNzMxMzh8MTc3NTA3Mzc5M3wzfGRpcmVjdHx2dT1lYXJ0aGRheXxkaXJlY3R8dnU9ZWFydGhkYXk%3D
+            - generic [ref=e189]:
+              - img "golden sunshine rays burst through clouds above the grand canyon." [ref=e191]
+              - generic [ref=e192]:
+                - heading "Protect Conservation Funding" [level=3] [ref=e193]
+                - paragraph [ref=e194]: Sign our pledge and tell your U.S. representatives that all the lands, waters and wildlife we depend on are depending on us to protect them.
+                - paragraph
+      - generic [ref=e196]:
+        - heading "Nature Needs You" [level=2] [ref=e197]
+        - paragraph [ref=e198]: There are so many ways you can get involved and do your part to support a world where people and nature thrive together.
+        - list [ref=e199]:
+          - listitem [ref=e200]:
+            - link "Volunteer" [ref=e201] [cursor=pointer]:
+              - /url: /en-us/get-involved/how-to-help/volunteer/
+              - generic [ref=e204]: Volunteer
+          - listitem [ref=e205]:
+            - link "Visit a Preserve" [ref=e206] [cursor=pointer]:
+              - /url: /en-us/get-involved/how-to-help/places-we-protect/
+              - generic [ref=e209]: Visit a Preserve
+          - listitem [ref=e210]:
+            - link "Take an Action" [ref=e211] [cursor=pointer]:
+              - /url: https://preserve.nature.org/page/80352/action/1
+              - generic [ref=e214]: Take an Action
+          - listitem [ref=e215]:
+            - link "Donate to Our Mission" [ref=e216] [cursor=pointer]:
+              - /url: /en-us/membership-and-giving/donate-to-our-mission/
+              - generic [ref=e219]: Donate to Our Mission
+      - generic [ref=e221]:
+        - generic [ref=e224]:
+          - generic [ref=e225]:
+            - heading "Discover Conservation Near You" [level=2] [ref=e226]
+            - paragraph [ref=e227]: Explore what The Nature Conservancy is doing in your community and support local conservation.
+          - generic [ref=e228]:
+            - generic [ref=e229]:
+              - generic [ref=e230]: Region
+              - combobox "Region" [ref=e232]:
+                - option "Select Region" [selected]
+                - option "Africa"
+                - option "Asia Pacific"
+                - option "Canada"
+                - option "Caribbean"
+                - option "Europe"
+                - option "India"
+                - option "Latin America"
+                - option "United States"
+            - generic [ref=e233]:
+              - generic [ref=e234]: State or province
+              - combobox "State or province" [ref=e236]:
+                - option "Select State or Province" [selected]
+                - option "Alabama"
+                - option "Alaska"
+                - option "Arizona"
+                - option "Arkansas"
+                - option "California"
+                - option "Colorado"
+                - option "Connecticut"
+                - option "Delaware"
+                - option "District of Columbia"
+                - option "Florida"
+                - option "Georgia"
+                - option "Hawai’i"
+                - option "Idaho"
+                - option "Illinois"
+                - option "Indiana"
+                - option "Iowa"
+                - option "Kansas"
+                - option "Kentucky"
+                - option "Louisiana"
+                - option "Maine"
+                - option "Maryland and D.C."
+                - option "Massachusetts"
+                - option "Michigan"
+                - option "Minnesota"
+                - option "Mississippi"
+                - option "Missouri"
+                - option "Montana"
+                - option "Nebraska"
+                - option "Nevada"
+                - option "New Hampshire"
+                - option "New Jersey"
+                - option "New Mexico"
+                - option "New York"
+                - option "North Carolina"
+                - option "North Dakota"
+                - option "Ohio"
+                - option "Oklahoma"
+                - option "Oregon"
+                - option "Pennsylvania"
+                - option "Rhode Island"
+                - option "South Carolina"
+                - option "South Dakota"
+                - option "Tennessee"
+                - option "Texas"
+                - option "Utah"
+                - option "Vermont"
+                - option "Virginia"
+                - option "Washington"
+                - option "West Virginia"
+                - option "Wisconsin"
+                - option "Wyoming"
+            - button "Visit My Area" [disabled] [ref=e237] [cursor=pointer]
+        - figure "image caption and credit" [ref=e239]:
+          - generic [ref=e240]:
+            - img "Fishermen from Pate Island in Lamu County."
+          - button "image caption and credit" [ref=e241] [cursor=pointer]: i
+  - contentinfo [ref=e242]:
+    - generic [ref=e243]:
+      - generic [ref=e244]:
+        - generic [ref=e246]:
+          - heading "Site Footer" [level=2]
+          - generic [ref=e247]:
+            - generic [ref=e248]:
+              - heading "Explore" [level=3] [ref=e249]:
+                - link "Explore" [ref=e250]:
+                  - /url: "#explore"
+              - list [ref=e251]:
+                - listitem [ref=e252]:
+                  - link "Our Mission" [ref=e253] [cursor=pointer]:
+                    - /url: /en-us/about-us/who-we-are/
+                - listitem [ref=e254]:
+                  - link "Our Accountability" [ref=e255] [cursor=pointer]:
+                    - /url: /en-us/about-us/who-we-are/accountability/
+                - listitem [ref=e256]:
+                  - link "Newsroom" [ref=e257] [cursor=pointer]:
+                    - /url: /en-us/featured-news/
+                - listitem [ref=e258]:
+                  - link "Magazine" [ref=e259] [cursor=pointer]:
+                    - /url: /en-us/magazine/
+                - listitem [ref=e260]:
+                  - link "Find Events" [ref=e261] [cursor=pointer]:
+                    - /url: /en-us/get-involved/how-to-help/events/
+                - listitem [ref=e262]:
+                  - link "Volunteer" [ref=e263] [cursor=pointer]:
+                    - /url: /en-us/get-involved/how-to-help/volunteer/
+            - generic [ref=e264]:
+              - heading "Connect" [level=3] [ref=e265]:
+                - link "Connect" [ref=e266]:
+                  - /url: "#connect"
+              - list [ref=e267]:
+                - listitem [ref=e268]:
+                  - link "Contact Us" [ref=e269] [cursor=pointer]:
+                    - /url: /en-us/about-us/contact-us/
+                - listitem [ref=e270]:
+                  - link "Careers" [ref=e271] [cursor=pointer]:
+                    - /url: https://careers.tnc.org/us/en
+                - listitem [ref=e272]:
+                  - link "FAQ" [ref=e273] [cursor=pointer]:
+                    - /url: /en-us/about-us/faqs/
+                - listitem [ref=e274]:
+                  - link "Ethics Helpline" [ref=e275] [cursor=pointer]:
+                    - /url: https://app.convercent.com/en-us/LandingPage/d5a417ab-ac2e-e811-80e2-000d3ab6ebad
+            - generic [ref=e276]:
+              - heading "Give" [level=3] [ref=e277]:
+                - link "Give" [ref=e278]:
+                  - /url: "#give"
+              - list [ref=e279]:
+                - listitem [ref=e280]:
+                  - link "Donate Now" [ref=e281] [cursor=pointer]:
+                    - /url: https://preserve.nature.org/page/80429/donate/1
+                - listitem [ref=e282]:
+                  - link "Membership" [ref=e283] [cursor=pointer]:
+                    - /url: /en-us/membership-and-giving/donate-to-our-mission/
+                - listitem [ref=e284]:
+                  - link "Gift & Estate Planning" [ref=e285] [cursor=pointer]:
+                    - /url: /en-us/membership-and-giving/donate-to-our-mission/gift-and-estate-planning/
+        - generic [ref=e288]:
+          - heading "Sign Up for E-News" [level=3] [ref=e289]
+          - generic [ref=e290]:
+            - generic [ref=e291]:
+              - generic [ref=e292] [cursor=pointer]: "Email:"
+              - generic [ref=e293]:
+                - searchbox "yourname@email.com" [ref=e294]
+                - button "Sign Up" [ref=e295] [cursor=pointer]
+            - generic [ref=e296]:
+              - generic [ref=e297] [cursor=pointer]: "Get text updates from The Nature Conservancy:"
+              - paragraph [ref=e298]:
+                - text: Text NATURE to 87897. By doing so, I agree to receive phone and text updates from The Nature Conservancy for the purposes of supporting and promoting its charitable initiatives at the submitted mobile number. Message and data rates may apply and message frequency varies. Text STOP to opt out or HELP for help.
+                - link "See Mobile Terms & Conditions" [ref=e299] [cursor=pointer]:
+                  - /url: https://www.nature.org/en-us/about-us/who-we-are/accountability/mobile-terms-and-conditions/
+      - generic [ref=e304]:
+        - heading "Social" [level=3] [ref=e306]
+        - generic [ref=e308]:
+          - link "Facebook" [ref=e310] [cursor=pointer]:
+            - /url: https://www.facebook.com/thenatureconservancy
+            - img "Facebook" [ref=e311]
+          - link "Instagram" [ref=e313] [cursor=pointer]:
+            - /url: https://www.instagram.com/nature_org/
+            - img "Instagram" [ref=e314]
+          - link "LinkedIn" [ref=e316] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/the-nature-conservancy/
+            - img "LinkedIn" [ref=e317]
+          - link "Threads" [ref=e319] [cursor=pointer]:
+            - /url: https://www.threads.net/@nature_org
+            - img "Threads" [ref=e320]
+          - link "TikTok" [ref=e322] [cursor=pointer]:
+            - /url: https://www.tiktok.com/@thenatureconservancy
+            - img "TikTok" [ref=e323]
+          - link "Twitter" [ref=e325] [cursor=pointer]:
+            - /url: https://twitter.com/nature_org
+            - img "Twitter" [ref=e326]
+          - link "Youtube" [ref=e328] [cursor=pointer]:
+            - /url: https://www.youtube.com/user/natureconservancy
+            - img "Youtube" [ref=e329]
+          - link "Bluesky" [ref=e331] [cursor=pointer]:
+            - /url: https://bsky.app/profile/nature.org
+            - img "Bluesky" [ref=e332]
+      - generic [ref=e336]:
+        - heading "Global Sites" [level=3] [ref=e338]
+        - generic [ref=e340]:
+          - link "Australia" [ref=e342] [cursor=pointer]:
+            - /url: https://www.natureaustralia.org.au/
+          - link "Brazil" [ref=e344] [cursor=pointer]:
+            - /url: https://www.tnc.org.br/
+          - link "Canada" [ref=e346] [cursor=pointer]:
+            - /url: https://www.natureunited.ca/
+          - link "China" [ref=e348] [cursor=pointer]:
+            - /url: https://tnc.org.cn/
+          - link "India" [ref=e350] [cursor=pointer]:
+            - /url: https://www.tncindia.in/
+          - link "Mexico" [ref=e352] [cursor=pointer]:
+            - /url: https://www.tncmx.org/
+          - generic [ref=e353]:
+            - text: "Hong Kong (China):"
+            - link "English" [ref=e354] [cursor=pointer]:
+              - /url: https://www.tnc.org.hk/en-hk/
+            - link "中文" [ref=e355] [cursor=pointer]:
+              - /url: https://www.tnc.org.hk/zh-hk/
+          - generic [ref=e356]:
+            - text: "Indonesia:"
+            - link "English" [ref=e357] [cursor=pointer]:
+              - /url: https://www.ykan.or.id/en/
+            - link "Bahasa" [ref=e358] [cursor=pointer]:
+              - /url: https://www.ykan.or.id/id/
+          - generic [ref=e359]:
+            - text: "Mongolia:"
+            - link "English" [ref=e360] [cursor=pointer]:
+              - /url: https://www.tncmongolia.org/en/
+            - link "Монгол хэл" [ref=e361] [cursor=pointer]:
+              - /url: https://www.tncmongolia.org/mn/
+      - generic [ref=e365]:
+        - link "The Nature Conservancy logo." [ref=e367] [cursor=pointer]:
+          - /url: /en-us/
+          - img "The Nature Conservancy logo." [ref=e368]
+        - generic [ref=e369]:
+          - paragraph [ref=e370]:
+            - text: The Nature Conservancy is a nonprofit, tax-exempt charitable organization (tax identification number 53-0242652) under Section 501(c)(3) of the U.S. Internal Revenue Code. Donations are tax-deductible as allowed by law. Global sites represent either regional branches of The Nature Conservancy or local affiliates of The Nature Conservancy that are separate entities. This site is protected by reCAPTCHA and the Google
+            - link "Privacy Policy" [ref=e371] [cursor=pointer]:
+              - /url: https://policies.google.com/privacy
+            - text: and
+            - link "Terms of Service" [ref=e372] [cursor=pointer]:
+              - /url: https://policies.google.com/terms
+            - text: apply.
+          - paragraph [ref=e373]:
+            - text: © 2026 The Nature Conservancy
+            - link "Terms of Use" [ref=e374] [cursor=pointer]:
+              - /url: /en-us/about-us/who-we-are/accountability/terms-of-use/
+            - text: "|"
+            - link "Privacy Policy" [ref=e375] [cursor=pointer]:
+              - /url: /en-us/about-us/who-we-are/accountability/privacy-policy/
+            - text: "|"
+            - link "Charitable Solicitation Disclosures" [ref=e376] [cursor=pointer]:
+              - /url: /en-us/about-us/who-we-are/accountability/charitable-solicitation-disclosure/
+            - text: "|"
+            - link "Mobile Terms & Conditions" [ref=e377] [cursor=pointer]:
+              - /url: /en-us/about-us/who-we-are/accountability/mobile-terms-and-conditions/
+            - text: "|"
+            - link "Notice of Nondiscrimination" [ref=e378] [cursor=pointer]:
+              - /url: /en-us/about-us/who-we-are/accountability/title-vi-notice/
+            - text: "|"
+            - link "Limited English Proficiency (LEP) Procedure" [ref=e379] [cursor=pointer]:
+              - /url: /en-us/about-us/who-we-are/accountability/limited-english-proficiency-procedure/
+            - text: "|"
+            - link "Cookie Settings" [ref=e380] [cursor=pointer]:
+              - /url: javascript:void()
